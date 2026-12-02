@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AllrightSoft mirror 앱의 카메라, 사진, 얼굴 좌표 처리와 개인정보 문의 안내입니다.">
+  <title>mirror · focus 개인정보처리방침 | AllrightSoft</title>
+  <link rel="canonical" href="https://allrightsoftware.com/mirror/privacy.html">
+  <style>
+    :root { color-scheme: light; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Malgun Gothic", sans-serif; color: #242424; background: #fff; }
+    * { box-sizing: border-box; }
+    body { margin: 0; line-height: 1.8; word-break: keep-all; overflow-wrap: anywhere; }
+    main { max-width: 780px; margin: 0 auto; padding: 40px 24px 64px; }
+    header { padding-bottom: 22px; border-bottom: 1px solid #ddd; }
+    h1 { margin: 20px 0 12px; font-size: 1.9rem; line-height: 1.4; }
+    h2 { margin: 32px 0 10px; font-size: 1.2rem; line-height: 1.5; }
+    p { margin: 12px 0; }
+    ul { padding-left: 22px; }
+    li { margin: 8px 0; }
+    a { color: #164c7e; text-underline-offset: 3px; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    .meta, footer { color: #555; font-size: .92rem; }
+    address { font-style: normal; }
+    footer { margin-top: 36px; padding-top: 18px; border-top: 1px solid #ddd; }
+    @media (max-width: 480px) { main { padding: 24px 18px 40px; } h1 { font-size: 1.6rem; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <a href="https://allrightsoftware.com/">AllrightSoft</a>
+    <h1>mirror · focus 개인정보처리방침</h1>
+    <p class="meta">시행일: <time datetime="2026-12-02">2026년 12월 2일</time><br>제공자: 올라잇소프트 (AllrightSoft)</p>
+    <p>mirror는 카메라 영상과 사용자가 선택한 사진을 기기 안에서 처리하는 거울 앱입니다. 카메라 영상, 사진, 얼굴 좌표를 개발자나 외부 서버로 전송하지 않습니다.</p>
+  </header>
+
+  <section aria-labelledby="scope">
+    <h2 id="scope">1. 적용 범위</h2>
+    <p>이 방침은 올라잇소프트가 제공하는 mirror Android 앱(패키지: kr.suyong.mirrorfocus)에 적용됩니다. 같은 앱의 브라우저 실행본에서 달라지는 저장 방식은 아래에 함께 설명합니다.</p>
+  </section>
+
+  <section aria-labelledby="data">
+    <h2 id="data">2. 사용하는 정보와 목적</h2>
+    <ul>
+      <li><strong>카메라 영상:</strong> 실시간 거울 화면, 확대, 좌우 반전, 눈·눈썹 비교, 화면 정지 및 사진 저장에 사용합니다. 실시간 영상을 동영상 파일로 녹화하지 않습니다.</li>
+      <li><strong>선택한 사진:</strong> 사용자가 파일 선택창에서 고른 사진만 읽어 거울 화면과 부위 확대에 사용합니다. 원본 사진을 수정하지 않습니다.</li>
+      <li><strong>얼굴 좌표:</strong> 기기에 포함된 MediaPipe 얼굴 랜드마크 모델로 눈·눈썹·코·입술 등의 위치를 계산하여 자동 확대, 비교 및 가이드 표시에 사용합니다. 얼굴 좌표는 실행 중 메모리에서 처리하며 별도 파일이나 데이터베이스에 보관하지 않습니다. 개인을 식별하거나 다른 사람의 얼굴과 대조하는 용도로 사용하지 않습니다.</li>
+      <li><strong>촬영 결과와 화면 설정:</strong> 저장 버튼을 누르면 현재 화면을 PNG 이미지로 저장합니다. 확대·조명·타이머 등의 선택은 현재 실행 중 기능을 제공하는 데 사용하며, 별도의 사용자 계정이나 서버 프로필을 만들지 않습니다.</li>
+    </ul>
+    <p>영상·사진·얼굴 좌표를 광고, 이용 행태 분석 또는 AI 모델 학습에 사용하지 않습니다. 앱에는 회원가입, 로그인, 광고 SDK, 이용 행태 분석 SDK, 원격 오류 보고 SDK가 포함되어 있지 않습니다.</p>
+  </section>
+
+  <section aria-labelledby="permissions">
+    <h2 id="permissions">3. 권한과 이용자의 선택</h2>
+    <ul>
+      <li><strong>카메라:</strong> 사용자가 카메라를 켤 때 권한을 요청합니다. 거부하면 실시간 거울을 사용할 수 없지만, 사용자가 직접 선택한 사진으로 볼 수 있습니다. Android 설정에서 언제든 권한을 변경할 수 있습니다.</li>
+      <li><strong>사진 선택과 저장:</strong> 사용자가 고른 파일만 열며 사진함 전체를 읽는 권한을 요청하지 않습니다. Android 10 이상에서 MediaStore를 사용하여 새 사진을 저장하므로 광범위한 저장소 권한도 요청하지 않습니다.</li>
+      <li><strong>기타 접근:</strong> 마이크, 위치, 연락처 권한을 요청하지 않습니다. Android 앱에 인터넷 권한이 선언되어 있으나, 거울과 얼굴 좌표 계산은 앱에 포함된 파일로 실행하며 영상·사진·얼굴 좌표를 서버로 보내지 않습니다.</li>
+    </ul>
+    <p>화면 정지는 표시된 화면을 멈추는 기능이며 카메라 자체를 끄지는 않습니다. 카메라를 끝내려면 설정에서 ‘카메라 끄기’를 선택하세요. Android 앱이 백그라운드로 이동하거나 사용자가 사진을 열면 사용 중인 카메라를 종료합니다.</p>
+  </section>
+
+  <section aria-labelledby="retention">
+    <h2 id="retention">4. 보관과 삭제</h2>
+    <p>미리보기 영상, 선택한 사진의 작업용 사본, 정지 화면과 얼굴 좌표는 실행 중 기기 메모리에 존재할 수 있습니다. 앱은 이를 자동으로 앨범이나 서버에 보관하지 않습니다. 앱 실행이 완전히 종료되면 해당 메모리는 운영체제에서 해제됩니다. 선택한 원본 사진은 사용자가 보관한 위치에 그대로 남습니다.</p>
+    <p>사용자가 저장한 PNG 사진은 Android의 <strong>Pictures/Mirror</strong> 폴더에 보관합니다. 브라우저 실행본은 브라우저 다운로드 기능으로 저장합니다. 저장한 사진은 사용자가 갤러리나 파일 관리 앱에서 직접 삭제할 때까지 남을 수 있으며, mirror를 제거해도 함께 삭제되지 않습니다. 별도로 만든 클라우드 백업이나 다른 앱의 사본은 해당 서비스에서 삭제해야 합니다.</p>
+    <p>브라우저의 오프라인 캐시는 앱 실행 파일과 얼굴 모델을 저장하며 개인 사진이나 얼굴 좌표를 캐시에 넣지 않습니다. 캐시는 브라우저의 사이트 데이터 삭제 기능으로 지울 수 있습니다. 개발자는 기기 안에만 있는 사진이나 얼굴 좌표에 원격으로 접근하거나 이를 복구·삭제할 수 없습니다.</p>
+  </section>
+
+  <section aria-labelledby="third-parties">
+    <h2 id="third-parties">5. 외부 제공과 보호 조치</h2>
+    <p>mirror는 카메라 영상, 사진, 얼굴 좌표 및 화면 설정을 개발자 서버나 제3자에게 전송·판매하지 않습니다. 얼굴 처리 라이브러리와 모델은 Android 앱에 포함되며 외부 AI API로 사진을 보내지 않습니다. 카메라는 허용된 권한 범위에서만 사용하고, 저장 요청 시 새 결과 파일만 작성합니다.</p>
+    <p>운영체제, 사용자가 선택한 파일 제공 서비스, 갤러리 및 사용자가 설정한 클라우드 백업은 각자의 정책에 따라 동작합니다. 클라우드 사진을 선택하거나 저장한 사진을 다른 서비스에서 백업하는 것은 해당 서비스의 처리 대상입니다.</p>
+  </section>
+
+  <section aria-labelledby="website">
+    <h2 id="website">6. 이 정책 웹페이지의 접속 기록</h2>
+    <p>이 웹페이지는 GitHub Pages에서 제공합니다. 페이지 방문 시 GitHub는 보안을 위해 방문자의 IP 주소를 기록·보관합니다. 이는 mirror Android 앱의 영상·사진·얼굴 좌표 처리와 별개입니다. 자세한 내용은 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 개인정보처리방침</a>에서 확인할 수 있습니다. 이 정책 페이지에는 광고, 분석 스크립트, 외부 폰트 또는 입력 양식이 없습니다.</p>
+  </section>
+
+  <section aria-labelledby="contact">
+    <h2 id="contact">7. 개인정보 문의와 권리 행사</h2>
+    <address>
+      제공자 및 개인정보 문의 담당: 올라잇소프트 (AllrightSoft)<br>
+      이메일: <a href="mailto:support@allrightsoftware.com">support@allrightsoftware.com</a><br>
+      웹사이트: <a href="https://allrightsoftware.com/">allrightsoftware.com</a>
+    </address>
+    <p>개인정보 처리에 관한 확인·정정·삭제 요청이나 사진 삭제 방법에 관한 문의는 위 이메일로 보낼 수 있습니다. 기기 안의 데이터는 개발자가 직접 열거나 지울 수 없으므로 이용자가 직접 삭제할 수 있는 방법을 안내합니다.</p>
+    <p>이메일로 문의하면 발신 이메일 주소와 사용자가 작성한 문의 내용이 개발자 및 메일 서비스에 전달됩니다. 개발자는 답변과 문제 해결을 위해 필요한 동안 이를 보관하고, 목적을 달성하면 삭제합니다. 법령상 보관 의무가 있는 경우에는 해당 의무에 따릅니다. 문의할 때 얼굴 사진이나 불필요한 개인정보를 보낼 필요는 없습니다.</p>
+  </section>
+
+  <section aria-labelledby="changes">
+    <h2 id="changes">8. 방침 변경</h2>
+    <p>정보 처리 방식이 바뀌면 이 페이지의 내용과 시행일을 갱신합니다. 새로운 서버 전송이나 광고·분석 기능이 추가되는 경우에는 실제 제공 전에 처리 항목과 목적을 알리고 필요한 권한·동의 절차를 제공합니다.</p>
+  </section>
+
+  <footer>© 2026 AllrightSoft · mirror</footer>
+</main>
+</body>
+</html>
