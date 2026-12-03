@@ -4,15 +4,15 @@ Interactive catalog at https://allrightsoftware.com/ . GitHub Pages publishes
 `main:/`. Preserve `CNAME`, canonical URL, Naver verification, robots, sitemap,
 HTTPS and existing email/DNS routing when updating the site.
 
-## Current presentation · 2026-11-25
+## Current presentation · 2026-12-03
 
 - The single source for order and operational status is Career_Management's
   `career_system/career_dossier/source/CAREER_SOURCE_MASTER.json`, `personal_projects`.
   The catalog derives `operationalStatus` and order from it, without a separate
-  priority/classification registry. Twelve entries represent eleven public
+  priority/classification registry. Thirteen entries represent twelve public
   projects because USED PICK keeps separate web and Android entries.
-- The plain left rail follows 서비스 중 → 폐기 → 검토 중. MORI CAM is last in
-  the operating group, directly after 우리여정 and before the discarded history.
+- The plain left rail follows 서비스 중 → 폐기 → 검토 중. 화장거울 is last in
+  the operating group, directly after MORI CAM and before the discarded history.
   The review group remains Virtual MCU → 대화 분석 → Doll Toss at the bottom.
   Platform/tool/game distinctions remain in each product's `kind` and detail line.
   Mobile folds the same list in place and closes it after selection.
@@ -42,6 +42,7 @@ retained for recovery.
 | 우리여정 | November 12 approved diary/map promotional composition using synthetic sample records. The underlying diary sample is October 23; not a new production capture. No private family pictures copied. |
 | USED PICK 앱 | November 13 approved Picky composition and November 12 search poster, based on real Android TWA captures. Illustrations are promotional artwork. |
 | MORI CAM | November 14 actual app UI: approved lemon/blue-vase sample camera and four-shot save/share screens. These are sample previews, not physical-camera or personal-face evidence. |
+| 화장거울 | `assets/final/mirror_brows_side_20261203.jpg`, unchanged copy of the approved December 3 Google Play anonymous diagram: 스토어 소개용 화면 구성 예시, 실제 사용자 얼굴·실제 기기 촬영 아님. |
 | Doll Toss | November 13 actual development-game introduction, copied from the approved operations screenshot. This is not proof of a public playable release. |
 | Virtual MCU | Live public circuit/pin-route view captured November 13. Idle/build-required state; not proof of firmware execution. |
 | Jira Obsidian | Latest safe approved September 9 installed-app sample-project capture. No private tenant data or release-version claim. |
@@ -75,9 +76,18 @@ retained for recovery.
   The former prerelease APK action and review-state copy are replaced. This
   confirms the Korean listing, not other-country availability or installation
   on a physical device. The existing approved November 14 images are preserved.
+- 화장거울 is `서비스 중 · Android 앱`. Its `Google Play에서 보기` action opens
+  the public Korean listing for `kr.suyong.mirrorfocus`:
+  https://play.google.com/store/apps/details?id=kr.suyong.mirrorfocus&hl=ko&gl=KR .
+  Confirmed public facts supplied for this update (December 3, 2026): HTTP 200,
+  install button, version `0.1.4`, update date `2026-12-03`. It enlarges facial
+  areas and adjusts brightness for makeup, with side-by-side or stacked comparison.
+  Store copy states on-device camera/face-coordinate processing, no sign-up and
+  no ads. Only the approved anonymous store diagram is used; source stays private.
+  Other-country availability and physical-device installation are not confirmed.
 - Doll Toss is under 검토 중 and remains a developing 3D game. It has an internal catalog introduction
   and approved screenshot only, with no external test URL or playable-release claim.
-- All eleven public projects remain visible with their source operational
+- All twelve public projects remain visible with their source operational
   status and actual platform/build stage. Explicitly excluded projects are not
   restored. COTEEPET and EMOTOWN remain 폐기 history without active promotion.
 - Jira Obsidian links the existing official Obsidian Context Map for Jira
