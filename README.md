@@ -1,5 +1,9 @@
 # AllrightSoft
 
+## 2026-12-12 service status
+
+서비스 중: 트레인갤러리, USED PICK(웹·앱), 우리여정, MORI CAM, 미러루. 서비스 중지: Jira Obsidian, K Stock, COTEEPET, EMOTOWN. 중지 제품은 개발 이력 그룹에만 표시하고 서비스 접속 링크는 제공하지 않습니다. 아래 날짜별 기록은 과거 상태입니다.
+
 Interactive catalog at https://allrightsoftware.com/ . GitHub Pages publishes
 `main:/`. Preserve `CNAME`, canonical URL, Naver verification, robots, sitemap,
 HTTPS and existing email/DNS routing when updating the site.
