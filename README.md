@@ -14,6 +14,7 @@ HTTPS and existing email/DNS routing when updating the site.
 - Only active, publicly linked products in `script.js` appear. SNS priority: 우리여정 → 미러루 → MORI CAM → 트레인갤러리 → USED PICK, per the December 12 Career_Management operations decision. USED PICK web and Android share one card. Discontinued/review products and unverified App Store links are excluded.
 - Update canonical project status and the public catalog first, then run `python links/build.py` and `python links/build.py --check` before deploying catalog changes. Static HTML works without JavaScript. The priority list is presentation order only.
 - Icons are reduced-size copies of existing launcher/store assets: couple `public/icons/icon-192.png`, mirror `mipmap-xxxhdpi/ic_launcher.png`, MORI-CAM `store-assets/play-2026-11-26-necut/icon-mori-necut-512.png`, Training_App `assets/icon.png`, USED_WEB Android `store_icon.png`. No private project data are included.
+- The SNS hub is branded only 만드는 몽상가, without the company logo/name or company-home link. Compact mobile spacing retains 44px action targets. Footer cross-links the three existing creator channels. The company homepage itself is unchanged.
 
 ## Current presentation · 2026-12-03
 

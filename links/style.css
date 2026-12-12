@@ -13,3 +13,8 @@
 @media(max-width:350px){.shell{padding-inline:12px}.service{padding:13px}.action{flex-basis:110px;padding-inline:8px;font-size:13px}.service p{font-size:13px}.service-top{gap:10px}.app-icon{width:52px;height:52px;flex-basis:52px}}
 @media(hover:hover){.action.play:hover{background:#38473d}.action.web:hover{background:#e5efe4}.footer a:hover{color:var(--green)}}
 @media(prefers-reduced-motion:reduce){.action{transition:none}}
+.shell{padding-bottom:max(14px,env(safe-area-inset-bottom))}
+.hero{padding:23px 0 15px}.hero h1{margin:0 0 5px;font-size:clamp(28px,5vw,36px)}.hero p{font-size:14px;line-height:1.45}
+.services{gap:9px}.service{padding:13px;gap:8px;border-radius:17px;box-shadow:none}.service-top{gap:11px;align-items:center}.app-icon{width:54px;height:54px;flex-basis:54px;border-radius:13px}.kind{font-size:10px;margin-bottom:2px}.service h2{font-size:18px;margin:0 0 3px}.service p{font-size:13px;line-height:1.38}.actions{gap:6px}.action{min-height:44px;padding:7px 10px;border-radius:10px;font-size:13px}.action svg{width:17px;height:17px}.footer{padding:10px 0 0;display:grid;justify-items:center;gap:2px;font-size:12px}.footer .socials{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}.footer a{min-height:44px;display:inline-flex;align-items:center;padding:6px 2px;text-decoration:none}.footer .contact{color:var(--muted);min-height:44px}
+@media(max-width:600px){.shell{padding-inline:13px}.hero{padding:17px 0 12px}.services{gap:7px}.service{padding:11px;gap:7px}.service-top{gap:10px}.app-icon{width:52px;height:52px;flex-basis:52px}.service h2{font-size:18px}}
+@media(max-width:350px){.shell{padding-inline:10px}.service{padding:10px}.app-icon{width:46px;height:46px;flex-basis:46px}.action{padding-inline:7px}.service p{font-size:12.5px}}
