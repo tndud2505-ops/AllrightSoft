@@ -8,6 +8,37 @@ Interactive catalog at https://allrightsoftware.com/ . GitHub Pages publishes
 `main:/`. Preserve `CNAME`, canonical URL, Naver verification, robots, sitemap,
 HTTPS and existing email/DNS routing when updating the site.
 
+## Language-aware catalog and introductions · 2026-12-14
+
+- Catalog, creator link hub, product names, descriptions and actions follow the
+  visitor's browser languages in order. Supported locales match Train Gallery:
+  `ko-KR`, `en-US`, `en-IN`, `pt-BR`, `ja-JP`, `hi-IN`. Unsupported languages fall
+  back to English. A `lang` query or a saved language choice takes precedence;
+  the selector's automatic option returns to browser detection.
+- `locales.js` contains the shared translations and locale resolution. The
+  original `script.js` product list remains the source for status, ordering,
+  approved images and destinations. Existing product functions and Korean
+  used-market scope are preserved in translated descriptions.
+- Product introductions can be linked with `?app=woori-journey`, `?app=mori-cam`
+  and the other existing product IDs; `lang` is optional. Selection preserves
+  both parameters. Google Play links pass the selected `hl` language and do not
+  force a `gl` country. This changes language presentation, not country availability.
+- `mirror/index.html`, `mirror/privacy.html` and `mirror/page-locales.js` mirror
+  the product project's approved six-locale introduction and policy. Policy text
+  is dated December 14 and retains on-device camera processing, ads and device
+  settings facts. Update these from `C:/DeVelop/mirror/public/{about.html,privacy.html,page-locales.js}`;
+  the public site's policy back link opens its introduction and the introduction's
+  action opens Google Play. No personal photos or account data are copied.
+- `python links/build.py` regenerates the creator hub from the same product list;
+  `python links/build.py --check` must pass. Its Making Dreamer brand stays separate
+  from the company catalog in every language.
+- The December 14 local browser check passed 64 cases: six locales plus French
+  fallback, all six active catalog entries, five hub cards, mirror introduction
+  and privacy, explicit and saved language choice, 320px/390px/1440px layouts,
+  image dialog and Escape, and no JavaScript page errors. Evidence lives in
+  `.workbench/locale-release-20261214/local/qa-result.json`; the same harness can
+  check the published origin. Hosting/search/DNS files are unchanged.
+
 ## SNS link hub · 2026-12-13
 
 - Profile link: `https://allrightsoftware.com/links/`. Separate mobile-first landing page for 만드는 몽상가; the company catalog remains unchanged.

@@ -1,0 +1,447 @@
+/* Public product copy only. Locale preferences never change product availability. */
+(function () {
+  'use strict';
+  const locales = ['ko-KR', 'en-US', 'en-IN', 'pt-BR', 'ja-JP', 'hi-IN'];
+  const names = ['한국어', 'English (US)', 'English (India)', 'Português (Brasil)', '日本語', 'हिन्दी'];
+  const translations = {
+  "트레인갤러리": [
+    "Train Gallery",
+    "Train Gallery",
+    "Train Gallery",
+    "Train Gallery"
+  ],
+  "우리여정": [
+    "Our Journey",
+    "Nossa Jornada",
+    "私たちの旅",
+    "हमारा सफ़र"
+  ],
+  "MORI CAM": [
+    "MORI CAM",
+    "MORI CAM",
+    "モリカム",
+    "मोरी कैम"
+  ],
+  "미러루": [
+    "Mirroru",
+    "Mirroru",
+    "ミラール",
+    "मिररू"
+  ],
+  "USED PICK 앱": [
+    "USED PICK app",
+    "App USED PICK",
+    "USED PICKアプリ",
+    "USED PICK ऐप"
+  ],
+  "대화 분석": [
+    "Conversation Analysis",
+    "Análise de conversas",
+    "会話分析",
+    "बातचीत का विश्लेषण"
+  ],
+  "언어": [
+    "Language",
+    "Idioma",
+    "言語",
+    "भाषा"
+  ],
+  "기기 언어": [
+    "Device language",
+    "Idioma do dispositivo",
+    "端末の言語",
+    "डिवाइस की भाषा"
+  ],
+  "제품으로 건너뛰기": [
+    "Skip to products",
+    "Ir para os produtos",
+    "製品へスキップ",
+    "उत्पादों पर जाएँ"
+  ],
+  "서비스 목록": [
+    "Product list",
+    "Lista de produtos",
+    "サービス一覧",
+    "उत्पाद सूची"
+  ],
+  "서비스 선택": [
+    "Choose a product",
+    "Escolha um produto",
+    "サービスを選択",
+    "उत्पाद चुनें"
+  ],
+  "서비스 중": [
+    "Available",
+    "Disponível",
+    "提供中",
+    "उपलब्ध"
+  ],
+  "서비스 중지": [
+    "Discontinued",
+    "Encerrado",
+    "提供終了",
+    "बंद"
+  ],
+  "서비스 예정": [
+    "In development",
+    "Em desenvolvimento",
+    "開発中",
+    "विकास में"
+  ],
+  "서비스로 가기": [
+    "Open product",
+    "Abrir produto",
+    "サービスを開く",
+    "उत्पाद खोलें"
+  ],
+  "서비스 링크 없음": [
+    "No service link",
+    "Sem link de serviço",
+    "サービスリンクなし",
+    "सेवा का लिंक नहीं है"
+  ],
+  "새 창": [
+    "New window",
+    "Nova janela",
+    "新しいウィンドウ",
+    "नई विंडो"
+  ],
+  "선택됨": [
+    "selected",
+    "selecionado",
+    "を選択しました",
+    "चुना गया"
+  ],
+  "제품 화면 크게 보기": [
+    "Enlarge product image",
+    "Ampliar imagem do produto",
+    "製品画像を拡大",
+    "उत्पाद की तस्वीर बड़ी करें"
+  ],
+  "제품 소개 이미지": [
+    "Product illustration",
+    "Imagem de apresentação",
+    "製品紹介画像",
+    "उत्पाद की परिचय तस्वीर"
+  ],
+  "화면 확대": [
+    "Enlarge image",
+    "Ampliar imagem",
+    "画像を拡大",
+    "तस्वीर बड़ी करें"
+  ],
+  "이미지 닫기": [
+    "Close image",
+    "Fechar imagem",
+    "画像を閉じる",
+    "तस्वीर बंद करें"
+  ],
+  "문의": [
+    "Contact",
+    "Contato",
+    "お問い合わせ",
+    "संपर्क"
+  ],
+  "Android 앱": [
+    "Android app",
+    "App Android",
+    "Androidアプリ",
+    "Android ऐप"
+  ],
+  "웹 서비스": [
+    "Web service",
+    "Serviço web",
+    "ウェブサービス",
+    "वेब सेवा"
+  ],
+  "웹 · Android 앱": [
+    "Web · Android app",
+    "Web · App Android",
+    "ウェブ・Androidアプリ",
+    "वेब · Android ऐप"
+  ],
+  "Jira 앱": [
+    "Jira app",
+    "App Jira",
+    "Jiraアプリ",
+    "Jira ऐप"
+  ],
+  "웹 카탈로그": [
+    "Web catalog",
+    "Catálogo web",
+    "ウェブカタログ",
+    "वेब कैटलॉग"
+  ],
+  "웹 갤러리": [
+    "Web gallery",
+    "Galeria web",
+    "ウェブギャラリー",
+    "वेब गैलरी"
+  ],
+  "웹 실습 도구": [
+    "Web learning tool",
+    "Ferramenta de prática web",
+    "ウェブ実習ツール",
+    "वेब अभ्यास टूल"
+  ],
+  "앱": [
+    "App",
+    "App",
+    "アプリ",
+    "ऐप"
+  ],
+  "3D 게임": [
+    "3D game",
+    "Jogo 3D",
+    "3Dゲーム",
+    "3D गेम"
+  ],
+  "검토용 화면": [
+    "Preview",
+    "Prévia",
+    "プレビュー",
+    "पूर्वावलोकन"
+  ],
+  "개발 중": [
+    "In development",
+    "Em desenvolvimento",
+    "開発中",
+    "विकास में"
+  ],
+  "Google Play에서 정식 출시된 Android 앱입니다.": [
+    "An Android app available on Google Play.",
+    "App Android publicado no Google Play.",
+    "Google Playで公開されているAndroidアプリです。",
+    "Google Play पर उपलब्ध Android ऐप।"
+  ],
+  "대한민국 Google Play에서 정식 출시된 Android 앱입니다.": [
+    "An Android app published on Google Play in South Korea.",
+    "App Android publicado no Google Play na Coreia do Sul.",
+    "韓国のGoogle Playで公開されているAndroidアプリです。",
+    "दक्षिण कोरिया के Google Play पर प्रकाशित Android ऐप।"
+  ],
+  "개발 중 · 감정이나 관계를 확정하는 진단 도구는 아닙니다.": [
+    "In development · It does not diagnose emotions or relationships.",
+    "Em desenvolvimento · Não diagnostica emoções ou relacionamentos.",
+    "開発中・感情や関係を断定する診断ツールではありません。",
+    "विकास में · भावनाओं या रिश्तों का निदान करने का उपकरण नहीं है।"
+  ],
+  "운동 영상을 달력에 기록하고, 자막과 스티커를 넣어 브이로그를 만들 수 있어요.": [
+    "Record workout videos on a calendar and make vlogs with captions and stickers.",
+    "Registre vídeos de treino no calendário e crie vlogs com legendas e figurinhas.",
+    "運動動画をカレンダーに記録し、字幕やステッカーを付けてVlogを作れます。",
+    "कसरत के वीडियो कैलेंडर में दर्ज करें और कैप्शन व स्टिकर के साथ व्लॉग बनाएँ।"
+  ],
+  "여러 중고 거래 사이트의 PC 부품 시세와 견적을 한곳에서 비교해요.": [
+    "Compare used PC component listings, asking prices and estimates from Korean resale sites in one place.",
+    "Compare anúncios, preços pedidos e orçamentos de peças de PC usadas em sites coreanos, em um só lugar.",
+    "韓国の中古取引サイトにあるPCパーツの出品価格や見積もりをまとめて比較できます。",
+    "कोरियाई सेकंड हैंड साइटों की PC पार्ट्स लिस्टिंग, माँगी गई कीमतें और अनुमान एक जगह तुलना करें।"
+  ],
+  "중고 PC 부품 매물과 가격을 휴대폰에서 비교해요.": [
+    "Compare used PC component listings and asking prices from Korean resale sites on your phone.",
+    "Compare no celular anúncios e preços pedidos de peças de PC usadas em sites coreanos.",
+    "韓国の中古PCパーツの出品と価格をスマートフォンで比較できます。",
+    "फ़ोन पर कोरियाई साइटों के पुराने PC पार्ट्स की लिस्टिंग और माँगी गई कीमतें तुलना करें।"
+  ],
+  "가족과 연인의 사진, 이야기, 방문 장소를 달력과 지도에 기록해요.": [
+    "Keep family and couple photos, stories and visited places in a calendar and memory map.",
+    "Guarde fotos, histórias e lugares visitados com a família ou a pessoa amada em um calendário e mapa de memórias.",
+    "家族やパートナーとの写真、物語、訪れた場所をカレンダーと思い出マップに記録できます。",
+    "परिवार और साथी की फ़ोटो, कहानियाँ और घूमी हुई जगहें कैलेंडर व यादों के नक्शे में सहेजें।"
+  ],
+  "컬러·필름 효과로 사진을 찍고 네컷 사진을 만들어요.": [
+    "Take photos with color and film effects and make four-shot photo strips.",
+    "Tire fotos com efeitos de cor e filme e crie tirinhas de quatro fotos.",
+    "カラーやフィルムの効果で撮影し、4コマ写真を作れます。",
+    "रंग और फ़िल्म इफ़ेक्ट से फ़ोटो लें और चार फ़ोटो की स्ट्रिप बनाएँ।"
+  ],
+  "눈과 눈썹 등 얼굴 부위를 확대하고 양쪽을 비교할 수 있는 거울 앱이에요.": [
+    "A mirror app that enlarges eyes, eyebrows and other facial areas so you can compare both sides.",
+    "Um app de espelho para ampliar olhos, sobrancelhas e outras áreas do rosto e comparar os dois lados.",
+    "目や眉など顔の部位を拡大し、左右を比較できるミラーアプリです。",
+    "आँखों, भौहों और चेहरे के अन्य हिस्सों को बड़ा करके दोनों तरफ तुलना करने वाला मिरर ऐप।"
+  ],
+  "국내 주식을 종목·테마로 찾고, 차트와 보조지표로 비교해 보세요.": [
+    "A discontinued service for exploring Korean stocks by company or theme and comparing charts and indicators.",
+    "Serviço encerrado para explorar ações coreanas por empresa ou tema e comparar gráficos e indicadores.",
+    "韓国株を銘柄やテーマで探し、チャートや指標を比較する提供終了サービスです。",
+    "कोरियाई शेयरों को कंपनी या थीम से खोजने और चार्ट व संकेतक तुलना करने वाली बंद सेवा।"
+  ],
+  "Epic·Task·Subtask를 트리와 맵으로 펼쳐 보고, 업무 사이의 연결 관계를 살펴보세요. 선택한 이슈의 설명과 댓글을 확인하고 Jira 원문으로 바로 이동할 수 있습니다.": [
+    "A discontinued Jira app for viewing Epic, Task and Subtask relationships in a tree or map, reading issue details and comments, and opening the original issue.",
+    "App Jira encerrado que mostrava relações entre Epic, Task e Subtask em árvore ou mapa, com detalhes, comentários e acesso à issue original.",
+    "Epic・Task・Subtaskの関係をツリーやマップで表示し、説明やコメントを確認して元の課題を開く、提供終了のJiraアプリです。",
+    "Epic, Task और Subtask के संबंध ट्री या मैप में देखने, विवरण और टिप्पणियाँ पढ़ने तथा मूल Jira इश्यू खोलने वाला बंद ऐप।"
+  ],
+  "작업 화면의 Codex Pet 캐릭터를 검색하고, 동작을 미리 확인해 패키지를 내려받던 웹 카탈로그입니다.": [
+    "A former web catalog for finding Codex Pet characters, previewing their animations and downloading packages.",
+    "Antigo catálogo web para encontrar personagens Codex Pet, visualizar animações e baixar pacotes.",
+    "Codex Petのキャラクターを探し、動きを確認してパッケージをダウンロードできたウェブカタログです。",
+    "Codex Pet किरदार खोजने, उनका एनीमेशन देखने और पैकेज डाउनलोड करने वाला पुराना वेब कैटलॉग।"
+  ],
+  "디자인과 콘텐츠에 쓰는 이모티콘 세트를 둘러보고, 이미지 묶음을 내려받던 웹 갤러리입니다.": [
+    "A former web gallery for browsing emoji sets for design and content and downloading image packs.",
+    "Antiga galeria web para explorar conjuntos de emojis para design e conteúdo e baixar pacotes de imagens.",
+    "デザインやコンテンツ向けの絵文字セットを探し、画像パックをダウンロードできたウェブギャラリーです。",
+    "डिज़ाइन और सामग्री के लिए इमोजी सेट देखने और इमेज पैक डाउनलोड करने वाली पुरानी वेब गैलरी।"
+  ],
+  "브라우저에서 C 펌웨어와 MCU·모터 회로의 제어 흐름을 연결하는 웹 실습 도구입니다. 핀과 레지스터, H-Bridge의 신호 경로를 따라가는 임베디드 제어 환경입니다.": [
+    "A web learning tool that connects C firmware with MCU and motor circuit control, letting you explore pins, registers and H-bridge signal paths.",
+    "Ferramenta de prática web que conecta firmware C ao controle de MCU e circuitos de motor, com pinos, registradores e sinais da ponte H.",
+    "CファームウェアとMCU・モーター回路の制御をつなぎ、ピン、レジスター、Hブリッジの信号経路を学ぶウェブ実習ツールです。",
+    "C फ़र्मवेयर को MCU और मोटर सर्किट कंट्रोल से जोड़कर पिन, रजिस्टर और H-bridge के सिग्नल पथ समझने वाला वेब अभ्यास टूल।"
+  ],
+  "카카오톡에서 내보낸 TXT의 통계와 표현, 이야기의 연결을 살펴보는 앱입니다. 분석 결과와 원문 근거를 연결하는 흐름을 개발하고 있습니다.": [
+    "An app in development for exploring statistics, expressions and narrative connections in KakaoTalk TXT exports, with results linked to the original text.",
+    "App em desenvolvimento para explorar estatísticas, expressões e conexões narrativas de arquivos TXT do KakaoTalk, ligando os resultados ao texto original.",
+    "KakaoTalkから書き出したTXTの統計、表現、話のつながりを調べ、結果と原文を結び付ける開発中のアプリです。",
+    "KakaoTalk से निकली TXT फ़ाइलों के आँकड़े, अभिव्यक्तियाँ और बातचीत के संबंध समझकर परिणाम मूल पाठ से जोड़ने वाला विकसित हो रहा ऐप।"
+  ],
+  "3D 집게를 조작해 인형을 뽑고, 획득한 인형을 책장에 전시하는 게임을 만들고 있습니다.": [
+    "A game in development where you operate a 3D claw to collect dolls and display them on a shelf.",
+    "Jogo em desenvolvimento no qual você controla uma garra 3D para pegar bonecos e exibi-los numa estante.",
+    "3Dクレーンを操作してぬいぐるみを取り、棚に飾るゲームを開発しています。",
+    "विकास में एक गेम जिसमें 3D क्लॉ से गुड़ियाँ लेकर उन्हें शेल्फ़ पर सजाया जाता है।"
+  ],
+  "올라잇소프트 AllrightSoft · 서비스와 앱": [
+    "AllrightSoft · Services and apps",
+    "AllrightSoft · Serviços e apps",
+    "AllrightSoft・サービスとアプリ",
+    "AllrightSoft · सेवाएँ और ऐप"
+  ],
+  "USED PICK, 트레인갤러리, 우리여정, MORI CAM, 미러루. AllrightSoft의 서비스 화면과 주요 기능을 보고 바로 이용하세요.": [
+    "Explore USED PICK, Train Gallery, Our Journey, MORI CAM and Mirroru from AllrightSoft.",
+    "Conheça USED PICK, Train Gallery, Nossa Jornada, MORI CAM e Mirroru da AllrightSoft.",
+    "AllrightSoftのUSED PICK、Train Gallery、私たちの旅、モリカム、ミラールをご覧ください。",
+    "AllrightSoft के USED PICK, Train Gallery, हमारा सफ़र, मोरी कैम और मिररू देखें।"
+  ],
+  "일상을 기록하고, 정보를 비교하고, 새로운 것을 배우는 서비스. 실제 화면과 함께 둘러보세요.": [
+    "Apps for recording daily life, comparing information and learning something new. Explore their screens and features.",
+    "Apps para registrar o cotidiano, comparar informações e aprender. Conheça as telas e os recursos.",
+    "日々を記録し、情報を比較し、新しいことを学ぶサービス。画面と機能をご覧ください。",
+    "रोज़मर्रा के पल सहेजने, जानकारी तुलना करने और नई चीज़ें सीखने वाले ऐप। स्क्रीन और सुविधाएँ देखें।"
+  ],
+  "트레인갤러리 운동 기록 화면": [
+    "Train Gallery workout calendar",
+    "Calendário de treinos do Train Gallery",
+    "Train Galleryの運動記録画面",
+    "Train Gallery का कसरत कैलेंडर"
+  ],
+  "만드는 몽상가": [
+    "Making Dreamer",
+    "Making Dreamer",
+    "Making Dreamer",
+    "Making Dreamer"
+  ],
+  "만드는 몽상가 · 앱과 웹 서비스": [
+    "Making Dreamer · Apps and web services",
+    "Making Dreamer · Apps e serviços web",
+    "Making Dreamer・アプリとウェブサービス",
+    "Making Dreamer · ऐप और वेब सेवाएँ"
+  ],
+  "만드는 몽상가가 직접 만든 앱과 웹 서비스. 현재 운영 중인 서비스를 만나보세요.": [
+    "Apps and web services made by Making Dreamer. Explore the available products.",
+    "Apps e serviços web criados por Making Dreamer. Conheça os produtos disponíveis.",
+    "Making Dreamerが作ったアプリとウェブサービス。提供中の製品をご覧ください。",
+    "Making Dreamer के बनाए ऐप और वेब सेवाएँ। उपलब्ध उत्पाद देखें।"
+  ],
+  "일상을 기록하고, 꾸미고, 더 편리하게. 직접 만든 앱과 웹을 만나보세요.": [
+    "Record, create and make everyday life easier. Explore our apps and websites.",
+    "Registre, crie e facilite o dia a dia. Conheça nossos apps e sites.",
+    "日々を記録し、彩り、便利にするアプリやウェブをご覧ください。",
+    "रोज़मर्रा की यादें सहेजें, सजाएँ और काम आसान करें। हमारे ऐप और वेबसाइट देखें।"
+  ],
+  "직접 만든 앱과 웹을 만나보세요.": [
+    "Explore the apps and websites I make.",
+    "Conheça os apps e sites que eu crio.",
+    "私が作ったアプリとウェブをご覧ください。",
+    "मेरे बनाए ऐप और वेबसाइट देखें।"
+  ],
+  "현재 운영 중인 앱과 웹 서비스": [
+    "Available apps and web services",
+    "Apps e serviços web disponíveis",
+    "提供中のアプリとウェブサービス",
+    "उपलब्ध ऐप और वेब सेवाएँ"
+  ],
+  "웹 바로가기": [
+    "Open website",
+    "Abrir site",
+    "ウェブを開く",
+    "वेबसाइट खोलें"
+  ],
+  "만드는 몽상가 SNS": [
+    "Making Dreamer social accounts",
+    "Redes sociais de Making Dreamer",
+    "Making DreamerのSNS",
+    "Making Dreamer सोशल खाते"
+  ],
+  "문의 및 기능 제안": [
+    "Contact and feature requests",
+    "Contato e sugestões",
+    "お問い合わせ・機能のご提案",
+    "संपर्क और सुविधा सुझाव"
+  ]
+};
+  const key = 'allrightsoft-language-v1';
+  function match(tag) {
+    const value = String(tag || '').toLowerCase().replaceAll('_','-');
+    const lang = value.split('-')[0];
+    if (lang === 'ko') return 'ko-KR';
+    if (lang === 'en') return value === 'en-in' ? 'en-IN' : 'en-US';
+    if (lang === 'pt') return 'pt-BR';
+    if (lang === 'ja') return 'ja-JP';
+    if (lang === 'hi') return 'hi-IN';
+    return null;
+  }
+  let choice = 'system';
+  try { const saved = localStorage.getItem(key); if (saved === 'system' || locales.includes(saved)) choice = saved; } catch (_) {}
+  const url = new URL(location.href);
+  const requested = match(url.searchParams.get('lang'));
+  if (requested) choice = requested;
+  const locale = choice === 'system' ? (Array.from(navigator.languages?.length ? navigator.languages : [navigator.language]).map(match).find(Boolean) || 'en-US') : choice;
+  const index = locale.startsWith('en') ? 0 : locale === 'pt-BR' ? 1 : locale === 'ja-JP' ? 2 : 3;
+  function t(value) {
+    if (!value) return value;
+    if (locale === 'ko-KR') return value === 'MORI CAM' ? '모리캠' : value;
+    return translations[value]?.[index] || value;
+  }
+  function storeHref(value) {
+    if (!value) return value;
+    const link = new URL(value, location.href);
+    if (link.origin === 'https://play.google.com' && link.pathname === '/store/apps/details') {
+      link.searchParams.delete('gl');
+      link.searchParams.set('hl', locale);
+    }
+    return link.href;
+  }
+  function product(value) {
+    const localized = {...value, name:t(value.name), description:t(value.description), kind:t(value.kind), note:t(value.note), linkLabel:t(value.linkLabel)};
+    localized.url = value.url ? storeHref(value.url) : value.url;
+    return localized;
+  }
+  window.SiteI18n = Object.freeze({locale,t,product,storeHref});
+  document.documentElement.lang = locale;
+  document.title = t(document.title);
+  for (const node of document.querySelectorAll('meta[name="description"],meta[property="og:title"],meta[property="og:description"],meta[property="og:image:alt"]')) node.content = t(node.content);
+  document.querySelector('meta[property="og:locale"]')?.setAttribute('content',locale.replace('-','_'));
+  const walk = document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode(node){return node.parentElement?.closest('script,style,select,textarea,code')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT;}});
+  const nodes = []; while(walk.nextNode()) nodes.push(walk.currentNode);
+  for(const node of nodes) { const original=node.textContent, value=original.trim(); if(value) node.textContent=original.replace(value,t(value)); }
+  for(const node of document.querySelectorAll('[aria-label]')) node.setAttribute('aria-label',t(node.getAttribute('aria-label')));
+  for(const anchor of document.querySelectorAll('a[href^="https://play.google.com/store/apps/details"]')) anchor.href=storeHref(anchor.href);
+  for(const card of document.querySelectorAll('.service[data-product]')) {
+    const name=card.querySelector('h2')?.textContent || '';
+    for(const link of card.querySelectorAll('.action')) link.setAttribute('aria-label',name+' '+link.querySelector('span')?.textContent);
+  }
+  const header=document.querySelector('.header,.hero');
+  if(header) {
+    const label=document.createElement('label');label.className='site-language';
+    const caption=document.createElement('span');caption.className='locale-control-label';caption.textContent=t('언어');
+    const select=document.createElement('select');select.setAttribute('aria-label',t('언어'));
+    [['system',t('기기 언어')],...locales.map((value,i)=>[value,names[i]])].forEach(([value,name])=>{const option=document.createElement('option');option.value=value;option.textContent=name;select.append(option);});
+    select.value=choice;
+    select.addEventListener('change',()=>{try{localStorage.setItem(key,select.value);}catch(_){}const nextUrl=new URL(location.href);if(select.value==='system')nextUrl.searchParams.delete('lang');else nextUrl.searchParams.set('lang',select.value);location.replace(nextUrl.href);});
+    label.append(caption,select);header.append(label);
+  }
+}());
