@@ -47,24 +47,18 @@ HTTPS and existing email/DNS routing when updating the site.
 - Icons are reduced-size copies of existing launcher/store assets: couple `public/icons/icon-192.png`, mirror `mipmap-xxxhdpi/ic_launcher.png`, MORI-CAM `store-assets/play-2026-11-26-necut/icon-mori-necut-512.png`, Training_App `assets/icon.png`, USED_WEB Android `store_icon.png`. No private project data are included.
 - The SNS hub is branded only 만드는 몽상가, without the company logo/name or company-home link. Compact mobile spacing retains 44px action targets. Footer cross-links the three existing creator channels. The company homepage itself is unchanged.
 
-## Current presentation · 2026-12-03
+## Current presentation · 2026-12-18
 
 - The single source for order and operational status is Career_Management's
   `career_system/career_dossier/source/CAREER_SOURCE_MASTER.json`, `personal_projects`.
   The catalog derives `operationalStatus` and order from it, without a separate
   priority/classification registry. Thirteen entries represent twelve public
   projects because USED PICK keeps separate web and Android entries.
-- The plain left rail follows 서비스 중 → 폐기 → 검토 중. 화장거울 is last in
-  the operating group, directly after MORI CAM and before the discarded history.
-  The review group remains Virtual MCU → 대화 분석 → Doll Toss at the bottom.
-  Platform/tool/game distinctions remain in each product's `kind` and detail line.
-  Mobile folds the same list in place and closes it after selection.
-- Existing live-product destinations are preserved. 폐기 entries keep historical
-  descriptions and `과거 사이트` links; this is an owner project decision, not
-  evidence that a server/domain was shut down. 검토 중 entries retain safe URLs
-  labelled `검토용 화면`; Doll Toss remains disabled without a URL.
-  A reachable demo, APK or store review never upgrades operational status.
-- Hover/click transitions, restrained pointer motion, image enlargement, Escape
+- The illustrated studio banner and Gaegu notes accompany three status tabs
+  (서비스 중 → 서비스 중지 → 서비스 예정). The product strip sits below the tabs
+  on narrow screens. Direct app links select the corresponding group and item.
+  Stopped products retain descriptions without service links.
+- Click or use the arrow keys to change products. Image enlargement, Escape
   closing and focus return are available. Reduced-motion preferences are honored.
 - Contact is the owner's explicitly authorized `tndud2505@naver.com` and
   `010-3940-3506`. Other private career/profile fields are not site content.

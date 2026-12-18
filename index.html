@@ -17,10 +17,10 @@
   <title>올라잇소프트 AllrightSoft · 서비스와 앱</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="preload" href="assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="styles.css?v=20261115-projects" />
+  <link rel="stylesheet" href="styles.css?v=20261218-studio" />
   <link rel="stylesheet" href="locale-ui.css?v=20261214" />
-  <script src="locales.js?v=20261214" defer></script>
-  <script src="script.js?v=20261214-locales" defer></script>
+  <script src="locales.js?v=20261218-studio" defer></script>
+  <script src="script.js?v=20261218-studio" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#showroom">제품으로 건너뛰기</a>
@@ -36,10 +36,18 @@
     <a class="brand" href="#showroom">ALLRIGHTSOFT</a>
   </header>
   <main id="showroom" class="showroom shell">
-    <details class="product-browser" open>
-      <summary>서비스 목록</summary>
-      <nav class="product-index" aria-label="서비스 선택">
-        <section class="index-group" aria-labelledby="index-services">
+    <section class="studio-intro" aria-labelledby="studio-title">
+      <h1 id="studio-title">일상에 손이 가는 앱을 만듭니다.</h1>
+      <img class="studio-shelf" src="assets/app-shelf.webp" width="1080" height="360" alt="" />
+    </section>
+    <div class="catalog-bar">
+      <div class="catalog-statuses" role="group" aria-label="서비스 상태" hidden>
+        <button type="button" aria-controls="product-group-services" aria-pressed="true">서비스 중</button>
+        <button type="button" aria-controls="product-group-history" aria-pressed="false">서비스 중지</button>
+        <button type="button" aria-controls="product-group-review" aria-pressed="false">서비스 예정</button>
+      </div>
+      <nav class="product-index" aria-label="앱·서비스 선택">
+        <section id="product-group-services" class="index-group" aria-labelledby="index-services">
           <h2 id="index-services">서비스 중</h2>
 
           <button type="button" data-product="train-gallery" aria-label="트레인갤러리" aria-pressed="true" aria-controls="product-stage"><span class="product-name">트레인갤러리</span></button>
@@ -50,34 +58,34 @@
           <button type="button" data-product="mori-cam" aria-label="MORI CAM" aria-pressed="false" aria-controls="product-stage"><span class="product-name">MORI CAM</span></button>
           <button type="button" data-product="mirror-focus" aria-label="미러루" aria-pressed="false" aria-controls="product-stage"><span class="product-name">미러루</span></button>
         </section>
-        <section class="index-group" aria-labelledby="index-history">
+        <section id="product-group-history" class="index-group" aria-labelledby="index-history">
           <h2 id="index-history">서비스 중지</h2>
           <button type="button" data-product="jira" aria-label="Jira Obsidian" aria-pressed="false" aria-controls="product-stage"><span class="product-name">Jira Obsidian</span></button>
           <button type="button" data-product="k-stock" aria-label="K Stock" aria-pressed="false" aria-controls="product-stage"><span class="product-name">K Stock</span></button>
           <button type="button" data-product="coteepet" aria-label="COTEEPET" aria-pressed="false" aria-controls="product-stage"><span class="product-name">COTEEPET</span></button>
           <button type="button" data-product="emotown" aria-label="EMOTOWN" aria-pressed="false" aria-controls="product-stage"><span class="product-name">EMOTOWN</span></button>
         </section>
-        <section class="index-group" aria-labelledby="index-review">
+        <section id="product-group-review" class="index-group" aria-labelledby="index-review">
           <h2 id="index-review">서비스 예정</h2>
           <button type="button" data-product="virtual-mcu" aria-label="Virtual MCU" aria-pressed="false" aria-controls="product-stage"><span class="product-name">Virtual MCU</span></button>
           <button type="button" data-product="chat-analysis" aria-label="대화 분석" aria-pressed="false" aria-controls="product-stage"><span class="product-name">대화 분석</span></button>
           <button type="button" data-product="doll-toss" aria-label="Doll Toss" aria-pressed="false" aria-controls="product-stage"><span class="product-name">Doll Toss</span></button>
         </section>
       </nav>
-    </details>
+    </div>
     <section id="product-stage" class="product-stage" aria-labelledby="product-title" data-active-product="train-gallery">
       <div class="product-heading">
-        <div class="product-title-row">
-          <h1 id="product-title">트레인갤러리</h1>
-          <a id="product-link" class="product-link" role="link" href="https://play.google.com/store/apps/details?id=com.trainingapp.traingallery" target="_blank" rel="noopener noreferrer" aria-label="트레인갤러리 · 서비스로 가기, 새 창"><span>서비스로 가기</span><svg class="icon" aria-hidden="true"><use href="#out" /></svg></a>
-        </div>
+        <h2 id="product-title">트레인갤러리</h2>
         <p id="product-description" class="product-description">운동 영상을 달력에 기록하고, 자막과 스티커를 넣어 브이로그를 만들 수 있어요.</p>
         <div class="product-details"><p id="product-note" class="product-note">서비스 중 · Android 앱</p><a id="product-secondary-link" class="secondary-link" hidden target="_blank" rel="noopener noreferrer"></a></div>
       </div>
-      <button class="product-media" data-format="phones" type="button" aria-label="트레인갤러리 제품 화면 크게 보기">
-        <span class="media-images"><img src="assets/final/train-gallery-calendar-20261106.png" width="390" height="844" alt="트레인갤러리 운동 달력" fetchpriority="high" /><img src="assets/final/train-gallery-vlog-20261106.png" width="390" height="844" alt="트레인갤러리 브이로그 편집" /></span>
-        <span class="expand-hint"><svg class="icon" aria-hidden="true"><use href="#expand" /></svg><span class="sr-only">화면 확대</span></span>
-      </button>
+      <div class="product-visual">
+        <a id="product-link" class="product-link" role="link" href="https://play.google.com/store/apps/details?id=com.trainingapp.traingallery&hl=ko&gl=KR" target="_blank" rel="noopener noreferrer" aria-label="트레인갤러리 · 열어보기, 새 창"><span>열어보기</span><svg class="icon" aria-hidden="true"><use href="#out" /></svg></a>
+        <button class="product-media" data-format="phones" type="button" aria-label="트레인갤러리 제품 화면 크게 보기">
+          <span class="media-images"><img src="assets/final/train-gallery-calendar-20261106.png" width="390" height="844" alt="트레인갤러리 운동 달력" fetchpriority="high" /><img src="assets/final/train-gallery-vlog-20261106.png" width="390" height="844" alt="트레인갤러리 브이로그 편집" /></span>
+          <span class="expand-hint"><svg class="icon" aria-hidden="true"><use href="#expand" /></svg><span class="sr-only">화면 확대</span></span>
+        </button>
+      </div>
       <p id="product-announcement" class="sr-only" aria-live="polite" aria-atomic="true"></p>
     </section>
   </main>

@@ -4,6 +4,10 @@
   const locales = ['ko-KR', 'en-US', 'en-IN', 'pt-BR', 'ja-JP', 'hi-IN'];
   const names = ['한국어', 'English (US)', 'English (India)', 'Português (Brasil)', '日本語', 'हिन्दी'];
   const translations = {
+  "일상에 손이 가는 앱을 만듭니다.": ["We make apps for everyday life.", "Criamos apps para o dia a dia.", "毎日使いたくなるアプリを作ります。", "हम रोज़मर्रा के लिए ऐप बनाते हैं।"],
+  "서비스 상태": ["Service status", "Status do serviço", "サービス状況", "सेवा की स्थिति"],
+  "앱·서비스 선택": ["Choose an app or service", "Escolha um app ou serviço", "アプリ・サービスを選択", "ऐप या सेवा चुनें"],
+  "열어보기": ["Open", "Abrir", "開く", "खोलें"],
   "트레인갤러리": [
     "Train Gallery",
     "Train Gallery",

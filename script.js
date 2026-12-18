@@ -27,15 +27,12 @@ const note=document.querySelector('#product-note');
 const dialog=document.querySelector('.image-dialog');
 const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
 const finePointer=matchMedia('(hover:hover) and (pointer:fine)');
-const productBrowser=document.querySelector('.product-browser');
-const compactLayout=matchMedia('(max-width:760px)');
-function syncProductBrowser(){productBrowser.open=!compactLayout.matches;}
-syncProductBrowser();
-compactLayout.addEventListener('change',syncProductBrowser);
+const productIndex=document.querySelector('.product-index');
+const statusBar=document.querySelector('.catalog-statuses');
+const statusButtons=[...statusBar.querySelectorAll('button')];
 const requestedProduct=new URL(location.href).searchParams.get('app');
 let activeId=products.some(product=>product.id===requestedProduct)?requestedProduct:'train-gallery';
 let transitionId=0;
-let hoverTimer;
 
 function productImages(product){
   return product.images.map(([file,alt])=>{
@@ -52,7 +49,8 @@ function updateProduct(product,images){
   stage.dataset.activeProduct=product.id;
   document.querySelector('#product-title').textContent=product.name;
   document.querySelector('#product-description').textContent=product.description;
-  const linkLabel=product.linkLabel||t('서비스로 가기');
+  const status=t(product.operationalStatus==="폐기"?"서비스 중지":product.operationalStatus==="검토 중"?"서비스 예정":product.operationalStatus);
+  const linkLabel=product.url?(product.linkLabel||t('열어보기')):status;
   primaryLink.querySelector('span').textContent=linkLabel;
   if(product.url)primaryLink.href=product.url;
   else primaryLink.removeAttribute('href');
@@ -62,7 +60,7 @@ function updateProduct(product,images){
   if(product.secondary){secondaryLink.href=product.secondary.url;secondaryLink.textContent=product.secondary.label;}
   else secondaryLink.removeAttribute('href');
   note.hidden=false;
-  note.textContent=[t(product.operationalStatus==="폐기"?"서비스 중지":product.operationalStatus==="검토 중"?"서비스 예정":product.operationalStatus),product.kind,product.note].filter(Boolean).join(' · ');
+  note.textContent=[status,product.kind,product.note].filter(Boolean).join(' · ');
   media.dataset.format=product.format||'screen';
   media.setAttribute('aria-label',product.name+' · '+t('제품 화면 크게 보기'));
   mediaImages.replaceChildren(...images);
@@ -91,21 +89,42 @@ async function activateProduct(id){
   heading.animate([{opacity:.25,transform:'translateY(5px)'},{opacity:1,transform:'translateY(0)'}],{duration:280,easing:'cubic-bezier(.2,.7,.2,1)'});
   mediaImages.animate([{opacity:0,transform:'translateY(15px) scale(.985)'},{opacity:1,transform:'translateY(0) scale(1)'}],{duration:420,easing:'cubic-bezier(.2,.7,.2,1)'});
 }
-indexButtons.forEach((button,index)=>{
+function showProductGroup(selected) {
+  for (const button of statusButtons) {
+    const isSelected = button === selected;
+    button.setAttribute('aria-pressed', String(isSelected));
+    document.getElementById(button.getAttribute('aria-controls')).hidden = !isSelected;
+  }
+}
+
+const initialButton=indexButtons.find(item=>item.dataset.product===activeId);
+const initialGroup=initialButton.closest('.index-group');
+showProductGroup(statusButtons.find(button=>button.getAttribute('aria-controls')===initialGroup.id));
+statusBar.hidden = false;
+function revealSelection(){
+  const selected=productIndex.querySelector('[aria-pressed="true"]');
+  const strip=productIndex.getBoundingClientRect();
+  const item=selected.getBoundingClientRect();
+  productIndex.scrollLeft+=Math.max(0,item.right-strip.right)+Math.min(0,item.left-strip.left);
+}
+document.fonts.ready.then(revealSelection);
+for (const button of statusButtons) {
+  button.addEventListener('click', () => {
+    if (button.getAttribute('aria-pressed') === 'true') return;
+    showProductGroup(button);
+    productIndex.scrollLeft = 0;
+    const group = document.getElementById(button.getAttribute('aria-controls'));
+    activateProduct(group.querySelector('[data-product]').dataset.product);
+  });
+}
+
+indexButtons.forEach(button=>{
   button.addEventListener('click',()=>{
-    clearTimeout(hoverTimer);
     activateProduct(button.dataset.product);
-    if(compactLayout.matches){productBrowser.open=false;productBrowser.querySelector('summary').focus();}
   });
-  button.addEventListener('pointerenter',()=>{
-    if(!finePointer.matches)return;
-    clearTimeout(hoverTimer);
-    hoverTimer=setTimeout(()=>activateProduct(button.dataset.product),130);
-  });
-  button.addEventListener('pointerleave',()=>clearTimeout(hoverTimer));
   button.addEventListener('keydown',event=>{
     const directions={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1};
-    const visibleButtons=indexButtons.filter(item=>!item.hidden);
+    const visibleButtons=indexButtons.filter(item=>!item.closest('[hidden]'));
     const visibleIndex=visibleButtons.indexOf(button);
     let target;
     if(event.key==='Home')target=0;
@@ -116,12 +135,6 @@ indexButtons.forEach((button,index)=>{
     visibleButtons[target].focus();
     activateProduct(visibleButtons[target].dataset.product);
   });
-});
-productBrowser.addEventListener('keydown',event=>{
-  if(event.key==='Escape'&&compactLayout.matches&&productBrowser.open){
-    productBrowser.open=false;
-    productBrowser.querySelector('summary').focus();
-  }
 });
 media.addEventListener('pointermove',event=>{
   if(reducedMotion.matches||!finePointer.matches)return;
