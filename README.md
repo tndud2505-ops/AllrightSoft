@@ -1,14 +1,16 @@
 # AllrightSoft
 
-## 2026-12-12 service status
+## Service status
 
-서비스 중: 트레인갤러리, USED PICK(웹·앱), 우리여정, MORI CAM, 미러루. 서비스 중지: Jira Obsidian, K Stock, COTEEPET, EMOTOWN. 중지 제품은 개발 이력 그룹에만 표시하고 서비스 접속 링크는 제공하지 않습니다. 아래 날짜별 기록은 과거 상태입니다.
+트레인갤러리, USED PICK(웹·앱), 우리여정, MORI CAM, 미러루, 월급도둑(Clock In / Out), 클로 갤러리(Claw Gallery)를 운영합니다.
+
+서비스가 중지된 Jira Obsidian, K Stock, COTEEPET, EMOTOWN은 서비스 접속 링크 없이 개발 이력 그룹에만 표시합니다. 아래 날짜별 기록은 과거 상태입니다.
 
 Interactive catalog at https://allrightsoftware.com/ . GitHub Pages publishes
 `main:/`. Preserve `CNAME`, canonical URL, Naver verification, robots, sitemap,
 HTTPS and existing email/DNS routing when updating the site.
 
-## Language-aware catalog and introductions · 2026-12-14
+## Language-aware catalog and introductions
 
 - Catalog, creator link hub, product names, descriptions and actions follow the
   visitor's browser languages in order. Supported locales match Train Gallery:
@@ -32,28 +34,26 @@ HTTPS and existing email/DNS routing when updating the site.
 - `python links/build.py` regenerates the creator hub from the same product list;
   `python links/build.py --check` must pass. Its Making Dreamer brand stays separate
   from the company catalog in every language.
-- The December 14 local browser check passed 64 cases: six locales plus French
-  fallback, all six active catalog entries, five hub cards, mirror introduction
-  and privacy, explicit and saved language choice, 320px/390px/1440px layouts,
-  image dialog and Escape, and no JavaScript page errors. Evidence lives in
-  `.workbench/locale-release-20261214/local/qa-result.json`; the same harness can
-  check the published origin. Hosting/search/DNS files are unchanged.
+- Historical browser results for the December 14 catalog remain in
+  `.workbench/locale-release-20261214/local/qa-result.json`. That run predates
+  the current status tabs and the two new releases.
 
-## SNS link hub · 2026-12-13
+## SNS link hub
 
-- Profile link: `https://allrightsoftware.com/links/`. Separate mobile-first landing page for 만드는 몽상가; the company catalog remains unchanged.
-- Only active, publicly linked products in `script.js` appear. SNS priority: 우리여정 → 미러루 → MORI CAM → 트레인갤러리 → USED PICK, per the December 12 Career_Management operations decision. USED PICK web and Android share one card. Discontinued/review products and unverified App Store links are excluded.
-- Update canonical project status and the public catalog first, then run `python links/build.py` and `python links/build.py --check` before deploying catalog changes. Static HTML works without JavaScript. The priority list is presentation order only.
-- Icons are reduced-size copies of existing launcher/store assets: couple `public/icons/icon-192.png`, mirror `mipmap-xxxhdpi/ic_launcher.png`, MORI-CAM `store-assets/play-2026-11-26-necut/icon-mori-necut-512.png`, Training_App `assets/icon.png`, USED_WEB Android `store_icon.png`. No private project data are included.
-- The SNS hub is branded only 만드는 몽상가, without the company logo/name or company-home link. Compact mobile spacing retains 44px action targets. Footer cross-links the three existing creator channels. The company homepage itself is unchanged.
+- [만드는 몽상가](https://allrightsoftware.com/links/) lists active products in this order.
+  우리여정 → 미러루 → 월급도둑 → 클로 갤러리 → MORI CAM → 트레인갤러리 → USED PICK.
+- Seven cards offer six official Google Play listings, the USED PICK website and the Claw Gallery browser game on itch.io. Both USED PICK links share one card. Discontinued products, previews, test APKs and unverified App Store links stay out of the hub.
+- Update the source status and public catalog first. The hub's presentation order lives in `PRIORITY`. The generated Korean HTML works without JavaScript.
+- Earlier icons use existing launcher and store assets from couple `public/icons/icon-192.png`, mirror `mipmap-xxxhdpi/ic_launcher.png`, MORI-CAM `store-assets/play-2026-11-26-necut/icon-mori-necut-512.png`, Training_App `assets/icon.png`, USED_WEB Android `store_icon.png`. No private project data are included.
+- The SNS hub is branded only 만드는 몽상가, without the company logo/name or company-home link. Compact mobile spacing retains 44px action targets. Footer cross-links the three existing creator channels.
 
-## Current presentation · 2026-12-18
+## Current presentation
 
-- The single source for order and operational status is Career_Management's
+- The source for order and operational status is Career_Management's
   `career_system/career_dossier/source/CAREER_SOURCE_MASTER.json`, `personal_projects`.
   The catalog derives `operationalStatus` and order from it, without a separate
-  priority/classification registry. Thirteen entries represent twelve public
-  projects because USED PICK keeps separate web and Android entries.
+  priority/classification registry. USED PICK has separate web and Android
+  entries in the catalog.
 - The illustrated studio banner and Gaegu notes accompany three status tabs
   (서비스 중 → 서비스 중지 → 서비스 예정). The product strip sits below the tabs
   on narrow screens. Direct app links select the corresponding group and item.
@@ -80,7 +80,8 @@ retained for recovery.
 | USED PICK 앱 | November 13 approved Picky composition and November 12 search poster, based on real Android TWA captures. Illustrations are promotional artwork. |
 | MORI CAM | November 14 actual app UI: approved lemon/blue-vase sample camera and four-shot save/share screens. These are sample previews, not physical-camera or personal-face evidence. |
 | 화장거울 | `assets/final/mirror_brows_side_20261203.jpg`, unchanged copy of the approved December 3 Google Play anonymous diagram: 스토어 소개용 화면 구성 예시, 실제 사용자 얼굴·실제 기기 촬영 아님. |
-| Doll Toss | November 13 actual development-game introduction, copied from the approved operations screenshot. This is not proof of a public playable release. |
+| 월급도둑 | Approved December 19 sample pay screen from Clock In / Out, `delivery/ko631-01.png`. The hub uses the original clock icon from `clockinout-launch/assets/icon.png`. Keep actual pay, work history and locations private. |
+| 클로 갤러리 | December 20 gameplay capture from the public itch.io HTML5 build. The hub thumbnail shows the rabbit from the public cover. |
 | Virtual MCU | Live public circuit/pin-route view captured November 13. Idle/build-required state; not proof of firmware execution. |
 | Jira Obsidian | Latest safe approved September 9 installed-app sample-project capture. No private tenant data or release-version claim. |
 | 대화 분석 | Approved September 8 fictional-conversation report, not a personal conversation. |
@@ -122,20 +123,25 @@ retained for recovery.
   Store copy states on-device camera/face-coordinate processing, no sign-up and
   no ads. Only the approved anonymous store diagram is used; source stays private.
   Other-country availability and physical-device installation are not confirmed.
-- Doll Toss is under 검토 중 and remains a developing 3D game. It has an internal catalog introduction
-  and approved screenshot only, with no external test URL or playable-release claim.
-- All twelve public projects remain visible with their source operational
-  status and actual platform/build stage. Explicitly excluded projects are not
-  restored. COTEEPET and EMOTOWN remain 폐기 history without active promotion.
-- Jira Obsidian links the existing official Obsidian Context Map for Jira
-  Marketplace listing. Do not describe development builds as public releases.
+- [월급도둑 / Clock In / Out](https://allrightsoftware.com/?app=salary-clock)
+  records clock-in and clock-out times and shows earnings in real time.
+  It opens [Google Play](https://play.google.com/store/apps/details?id=com.allrightsoft.clockinout).
+- [클로 갤러리 / Claw Gallery](https://allrightsoftware.com/?app=doll-toss)
+  keeps its existing product ID. Players use a 3D claw to collect plush toys
+  and arrange them in a display case. The public game runs in the browser
+  on [itch.io](https://tndud2505-ops.itch.io/claw-gallery). No Toss or other
+  store release is claimed.
+- Jira Obsidian, K Stock, COTEEPET and EMOTOWN remain in the discontinued
+  group without catalog actions. Legacy support URLs are listed below.
 - 대화 분석 is labelled as a developing app and keeps its existing TXT-import link. It explores conversation evidence;
   it does not diagnose feelings or relationships.
 
 ## Preview and recovery
 
+Run from the root of the worktree being reviewed.
+
 ```powershell
-python -m http.server 4198 --bind 127.0.0.1 --directory C:\DeVelop\AllrightSoft
+python -m http.server 4198 --bind 127.0.0.1
 ```
 
 The final source replaces the former banner/card catalog. Recovery base:
@@ -152,6 +158,8 @@ publication proof is stored under Career_Management's
 `career_system/products/operations-evidence/2026-11-15/allrightsoft/`.
 
 ## Search registration
+
+The sitemap includes the homepage and the creator hub at `/links/`. Catalog query parameters select products on the same canonical homepage. Search and Open Graph descriptions cover active products only.
 
 Canonical homepage: `https://allrightsoftware.com/`. Google Search Console's
 existing domain property and homepage indexing were confirmed November 11;

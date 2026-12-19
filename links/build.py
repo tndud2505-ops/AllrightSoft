@@ -6,10 +6,11 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-# SNS priority confirmed in Career_Management/product_operations.md on 2026-12-12.
+# Keep the existing SNS priority, with both new releases immediately after Mirroru.
 # This is presentation order only, not a second operational-status register.
-PRIORITY = ['woori-journey', 'mirror-focus', 'mori-cam', 'train-gallery', 'used-pick-app']
+PRIORITY = ['woori-journey', 'mirror-focus', 'salary-clock', 'doll-toss', 'mori-cam', 'train-gallery', 'used-pick-app']
 ICONS = {'woori-journey': 'woori-journey.png', 'mirror-focus': 'mirror-focus.png',
+         'salary-clock': 'salary-clock.png', 'doll-toss': 'doll-toss.png',
          'mori-cam': 'mori-cam.png', 'train-gallery': 'train-gallery.png', 'used-pick-app': 'used-pick.png'}
 ESC = lambda value: html.escape(str(value), quote=True)
 PLAY = '<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="#35a8e0" d="M3 2v20l11-10Z"/><path fill="#56c46b" d="m3 2 14 8-3 2Z"/><path fill="#ffc43b" d="m14 12 3-2 4 2-4 2Z"/><path fill="#ef5751" d="m3 22 14-8-3-2Z"/></svg>'
@@ -31,7 +32,7 @@ def build():
         name = 'USED PICK' if i == 'used-pick-app' else p['name']
         description = p['description']
         is_play = p['url'].startswith('https://play.google.com/')
-        links = [(p['url'], 'Google Play', PLAY, 'play')] if is_play else [(p['url'], '웹 바로가기', WEB, 'web')]
+        links = [(p['url'], 'Google Play', PLAY, 'play')] if is_play else [(p['url'], p.get('linkLabel', '웹 바로가기'), WEB, 'web')]
         if i == 'used-pick-app' and 'used-pick-web' in by_id:
             description = by_id['used-pick-web']['description']
             links.insert(0, (by_id['used-pick-web']['url'], '웹 바로가기', WEB, 'web'))

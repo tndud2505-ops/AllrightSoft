@@ -42,7 +42,12 @@
   ],
   "일상에 손이 가는 앱을 만듭니다.": ["We make apps for everyday life.", "Criamos apps para o dia a dia.", "毎日使いたくなるアプリを作ります。", "हम रोज़मर्रा के लिए ऐप बनाते हैं।"],
   "서비스 상태": ["Service status", "Status do serviço", "サービス状況", "सेवा की स्थिति"],
-  "앱·서비스 선택": ["Choose an app or service", "Escolha um app ou serviço", "アプリ・サービスを選択", "ऐप या सेवा चुनें"],
+  "앱·웹 서비스·게임 선택": [
+    "Choose an app, web service or game",
+    "Escolha um app, serviço web ou jogo",
+    "アプリ・ウェブサービス・ゲームを選択",
+    "ऐप, वेब सेवा या गेम चुनें"
+  ],
   "열어보기": ["Open", "Abrir", "開く", "खोलें"],
   "트레인갤러리": [
     "Train Gallery",
@@ -230,12 +235,6 @@
     "アプリ",
     "ऐप"
   ],
-  "3D 게임": [
-    "3D game",
-    "Jogo 3D",
-    "3Dゲーム",
-    "3D गेम"
-  ],
   "검토용 화면": [
     "Preview",
     "Prévia",
@@ -338,29 +337,71 @@
     "KakaoTalkから書き出したTXTの統計、表現、話のつながりを調べ、結果と原文を結び付ける開発中のアプリです。",
     "KakaoTalk से निकली TXT फ़ाइलों के आँकड़े, अभिव्यक्तियाँ और बातचीत के संबंध समझकर परिणाम मूल पाठ से जोड़ने वाला विकसित हो रहा ऐप।"
   ],
-  "3D 집게를 조작해 인형을 뽑고, 획득한 인형을 책장에 전시하는 게임을 만들고 있습니다.": [
-    "A game in development where you operate a 3D claw to collect dolls and display them on a shelf.",
-    "Jogo em desenvolvimento no qual você controla uma garra 3D para pegar bonecos e exibi-los numa estante.",
-    "3Dクレーンを操作してぬいぐるみを取り、棚に飾るゲームを開発しています。",
-    "विकास में एक गेम जिसमें 3D क्लॉ से गुड़ियाँ लेकर उन्हें शेल्फ़ पर सजाया जाता है।"
+  "월급도둑": [
+    "Clock In / Out",
+    "Clock In / Out",
+    "Clock In / Out",
+    "Clock In / Out"
   ],
-  "올라잇소프트 AllrightSoft · 서비스와 앱": [
-    "AllrightSoft · Services and apps",
-    "AllrightSoft · Serviços e apps",
-    "AllrightSoft・サービスとアプリ",
-    "AllrightSoft · सेवाएँ और ऐप"
+  "클로 갤러리": [
+    "Claw Gallery",
+    "Claw Gallery",
+    "Claw Gallery",
+    "Claw Gallery"
   ],
-  "USED PICK, 트레인갤러리, 우리여정, MORI CAM, 미러루. AllrightSoft의 서비스 화면과 주요 기능을 보고 바로 이용하세요.": [
-    "Explore USED PICK, Train Gallery, Our Journey, MORI CAM and Mirroru from AllrightSoft.",
-    "Conheça USED PICK, Train Gallery, Nossa Jornada, MORI CAM e Mirroru da AllrightSoft.",
-    "AllrightSoftのUSED PICK、Train Gallery、私たちの旅、モリカム、ミラールをご覧ください。",
-    "AllrightSoft के USED PICK, Train Gallery, हमारा सफ़र, मोरी कैम और मिररू देखें।"
+  "웹 게임": [
+    "Browser game",
+    "Jogo de navegador",
+    "ブラウザゲーム",
+    "ब्राउज़र गेम"
   ],
-  "일상을 기록하고, 정보를 비교하고, 새로운 것을 배우는 서비스. 실제 화면과 함께 둘러보세요.": [
-    "Apps for recording daily life, comparing information and learning something new. Explore their screens and features.",
-    "Apps para registrar o cotidiano, comparar informações e aprender. Conheça as telas e os recursos.",
-    "日々を記録し、情報を比較し、新しいことを学ぶサービス。画面と機能をご覧ください。",
-    "रोज़मर्रा के पल सहेजने, जानकारी तुलना करने और नई चीज़ें सीखने वाले ऐप। स्क्रीन और सुविधाएँ देखें।"
+  "itch.io에서 플레이": [
+    "Play on itch.io",
+    "Jogar no itch.io",
+    "itch.ioで遊ぶ",
+    "itch.io पर खेलें"
+  ],
+  "출퇴근 시간을 기록하고 오늘 번 급여를 실시간으로 확인해요.": [
+    "Clock in, clock out and track your earnings in real time.",
+    "Registre a entrada e a saída e veja em tempo real quanto ganhou hoje.",
+    "出退勤時刻を記録し、今日の稼ぎをリアルタイムで確認できます。",
+    "काम शुरू और खत्म करने का समय दर्ज करें और आज की कमाई रियल टाइम में देखें।"
+  ],
+  "3D 집게로 인형을 뽑고, 모은 인형을 진열장에 원하는 대로 배치해요.": [
+    "Use a 3D claw to pick up plush toys and arrange them in your display case.",
+    "Use a garra 3D para pegar bichinhos de pelúcia e arrume sua coleção na vitrine.",
+    "3Dクレーンでぬいぐるみをつかみ、集めたぬいぐるみを好きなように棚に飾れます。",
+    "3D पंजे से मुलायम खिलौने उठाएँ और उन्हें अपनी पसंद से शोकेस में सजाएँ।"
+  ],
+  "월급도둑의 근무 시간과 급여 예시 화면": [
+    "Sample hours worked and earnings in Clock In / Out",
+    "Exemplo de horas trabalhadas e ganhos no Clock In / Out",
+    "Clock In / Outの勤務時間と給与の表示例",
+    "Clock In / Out में काम के समय और कमाई का उदाहरण"
+  ],
+  "클로 갤러리에서 집게로 봉제인형을 조준하는 화면": [
+    "Aiming the claw at plush toys in Claw Gallery",
+    "Garra apontada para os bichinhos de pelúcia no Claw Gallery",
+    "Claw Galleryでぬいぐるみを狙うクレーン",
+    "Claw Gallery में खिलौनों के ऊपर रखा पंजा"
+  ],
+  "올라잇소프트 AllrightSoft · 앱·웹 서비스·게임": [
+    "AllrightSoft · Apps, web services and games",
+    "AllrightSoft · Apps, serviços web e jogos",
+    "AllrightSoft・アプリ、ウェブサービス、ゲーム",
+    "AllrightSoft · ऐप, वेब सेवाएँ और गेम"
+  ],
+  "트레인갤러리, 유즈픽(USED PICK), 우리여정, 모리캠(MORI CAM), 미러루, 월급도둑(Clock In / Out), 클로 갤러리(Claw Gallery)의 주요 기능과 화면을 확인하세요.": [
+    "Explore Train Gallery, USED PICK, Our Journey, MORI CAM, Mirroru, Clock In / Out and Claw Gallery by AllrightSoft.",
+    "Conheça Train Gallery, USED PICK, Nossa Jornada, MORI CAM, Mirroru, Clock In / Out e Claw Gallery da AllrightSoft.",
+    "AllrightSoftのTrain Gallery、USED PICK、私たちの旅、モリカム、ミラール、Clock In / Out、Claw Galleryの機能と画面をご覧ください。",
+    "AllrightSoft के Train Gallery, USED PICK, हमारा सफ़र, मोरी कैम, मिररू, Clock In / Out और Claw Gallery देखें।"
+  ],
+  "월급도둑으로 오늘 번 급여를 확인하고 클로 갤러리에서 인형을 뽑아 보세요. AllrightSoft의 앱과 웹 서비스를 한곳에서 만나보세요.": [
+    "Track today’s earnings in Clock In / Out and collect plush toys in Claw Gallery. Explore AllrightSoft apps and web services.",
+    "Veja quanto ganhou hoje no Clock In / Out e colecione bichinhos no Claw Gallery. Conheça os apps e serviços web da AllrightSoft.",
+    "Clock In / Outで今日の稼ぎを確認したり、Claw Galleryでぬいぐるみを集めたり。AllrightSoftのアプリとウェブサービスをご覧ください。",
+    "Clock In / Out में आज की कमाई देखें और Claw Gallery में खिलौने इकट्ठे करें। AllrightSoft के ऐप और वेब सेवाएँ देखें।"
   ],
   "트레인갤러리 운동 기록 화면": [
     "Train Gallery workout calendar",
@@ -374,35 +415,35 @@
     "Making Dreamer",
     "Making Dreamer"
   ],
-  "만드는 몽상가 · 앱과 웹 서비스": [
-    "Making Dreamer · Apps and web services",
-    "Making Dreamer · Apps e serviços web",
-    "Making Dreamer・アプリとウェブサービス",
-    "Making Dreamer · ऐप और वेब सेवाएँ"
+  "만드는 몽상가 · 앱·웹 서비스·게임": [
+    "Making Dreamer · Apps, web services and games",
+    "Making Dreamer · Apps, serviços web e jogos",
+    "Making Dreamer・アプリ、ウェブサービス、ゲーム",
+    "Making Dreamer · ऐप, वेब सेवाएँ और गेम"
   ],
-  "만드는 몽상가가 직접 만든 앱과 웹 서비스. 현재 운영 중인 서비스를 만나보세요.": [
-    "Apps and web services made by Making Dreamer. Explore the available products.",
-    "Apps e serviços web criados por Making Dreamer. Conheça os produtos disponíveis.",
-    "Making Dreamerが作ったアプリとウェブサービス。提供中の製品をご覧ください。",
-    "Making Dreamer के बनाए ऐप और वेब सेवाएँ। उपलब्ध उत्पाद देखें।"
+  "우리여정, 미러루, 월급도둑, 모리캠, 트레인갤러리, 유즈픽의 Google Play 링크와 유즈픽 웹, 클로 갤러리 itch.io 게임을 한곳에 모았어요.": [
+    "Find Our Journey, Mirroru, Clock In / Out, MORI CAM, Train Gallery and USED PICK on Google Play. Open USED PICK on the web or play Claw Gallery on itch.io.",
+    "Encontre Nossa Jornada, Mirroru, Clock In / Out, MORI CAM, Train Gallery e USED PICK no Google Play. Acesse o site do USED PICK ou jogue Claw Gallery no itch.io.",
+    "私たちの旅、ミラール、Clock In / Out、モリカム、Train Gallery、USED PICKのGoogle Playリンクと、USED PICKのウェブ版、itch.ioのClaw Galleryをまとめました。",
+    "Google Play पर हमारा सफ़र, मिररू, Clock In / Out, मोरी कैम, Train Gallery और USED PICK पाएँ। वेब पर USED PICK खोलें या itch.io पर Claw Gallery खेलें।"
   ],
-  "일상을 기록하고, 꾸미고, 더 편리하게. 직접 만든 앱과 웹을 만나보세요.": [
-    "Record, create and make everyday life easier. Explore our apps and websites.",
-    "Registre, crie e facilite o dia a dia. Conheça nossos apps e sites.",
-    "日々を記録し、彩り、便利にするアプリやウェブをご覧ください。",
-    "रोज़मर्रा की यादें सहेजें, सजाएँ और काम आसान करें। हमारे ऐप और वेबसाइट देखें।"
+  "월급도둑은 Google Play에서, 클로 갤러리는 itch.io에서 만나보세요.": [
+    "Get Clock In / Out on Google Play and play Claw Gallery on itch.io.",
+    "Baixe Clock In / Out no Google Play e jogue Claw Gallery no itch.io.",
+    "Clock In / OutはGoogle Playで、Claw Galleryはitch.ioでお楽しみください。",
+    "Google Play पर Clock In / Out पाएँ और itch.io पर Claw Gallery खेलें।"
   ],
-  "직접 만든 앱과 웹을 만나보세요.": [
-    "Explore the apps and websites I make.",
-    "Conheça os apps e sites que eu crio.",
-    "私が作ったアプリとウェブをご覧ください。",
-    "मेरे बनाए ऐप और वेबसाइट देखें।"
+  "직접 만든 앱과 웹 서비스, 게임을 만나보세요.": [
+    "Explore my apps, web services and games.",
+    "Conheça meus apps, serviços web e jogos.",
+    "私が作ったアプリ、ウェブサービス、ゲームをご覧ください。",
+    "मेरे बनाए ऐप, वेब सेवाएँ और गेम देखें।"
   ],
-  "현재 운영 중인 앱과 웹 서비스": [
-    "Available apps and web services",
-    "Apps e serviços web disponíveis",
-    "提供中のアプリとウェブサービス",
-    "उपलब्ध ऐप और वेब सेवाएँ"
+  "현재 운영 중인 앱·웹 서비스·게임": [
+    "Available apps, web services and games",
+    "Apps, serviços web e jogos disponíveis",
+    "提供中のアプリ、ウェブサービス、ゲーム",
+    "उपलब्ध ऐप, वेब सेवाएँ और गेम"
   ],
   "웹 바로가기": [
     "Open website",

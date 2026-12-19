@@ -39,7 +39,7 @@ h1,h2,p,a,button{word-break:keep-all;overflow-wrap:break-word}
 .media-images{display:flex;align-items:center;justify-content:center;gap:22px;width:100%;height:100%;min-height:0;transform:rotateX(var(--tilt-x,0deg)) rotateY(var(--tilt-y,0deg));transition:transform .28s ease-out;transform-style:preserve-3d}
 .media-images img{max-height:100%;max-width:100%;width:auto;height:auto;object-fit:contain;border:1px solid #e9ebe7;border-radius:3px;box-shadow:0 6px 20px -15px #1c291f48}
 .product-media[data-format="phones"]{height:clamp(288px,33vw,400px);aspect-ratio:auto;background:#f1f6f2}
-.product-media[data-format="phones"] .media-images img{max-width:calc(50% - 12px)}
+.product-media[data-format="phones"] .media-images img:not(:only-child){max-width:calc(50% - 12px)}
 .product-media[data-format="dark"]{background:#0c1921}
 .product-media[data-format="promo"]{background:#faf8f1}
 .product-media[data-format="promo"] .media-images img{border:0;box-shadow:none}
@@ -234,7 +234,7 @@ h1,h2,p,a,button{word-break:keep-all;overflow-wrap:break-word}
   .catalog-statuses button { padding-inline: 5px; font-size: 12px; }
   .product-index button { min-height: 42px; padding-inline: 7px; font-size: 13px; }
   .media-images { gap: 14px; }
-  .product-media[data-format="phones"] .media-images img { max-width: calc(50% - 7px); }
+  .product-media[data-format="phones"] .media-images img:not(:only-child) { max-width: calc(50% - 7px); }
   .contact h2 { width: 100%; }
   .contact .icon { width: 18px; height: 18px; }
   .image-dialog { padding: 12px; }
@@ -253,7 +253,7 @@ h1,h2,p,a,button{word-break:keep-all;overflow-wrap:break-word}
 
 .studio-intro h1, .catalog-statuses button { white-space: normal; overflow-wrap: anywhere; }
 
-@media (max-width: 640px) {
+@media (max-width: 1199px) {
   .catalog-bar { flex-direction: column; align-items: stretch; gap: 0; }
   .catalog-statuses { padding: 0; border: 0; }
   .catalog-statuses button { flex: 1; }

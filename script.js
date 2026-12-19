@@ -6,13 +6,14 @@ const products = [
   {"id":"woori-journey","name":"우리여정","description":"가족과 연인의 사진, 이야기, 방문 장소를 달력과 지도에 기록해요.","url":"https://play.google.com/store/apps/details?id=app.dulharu.couple","format":"promo","images":[["final/woori-journey-feature-20261112.png","우리여정 사진 일기와 추억 지도 소개. 합성 샘플 기록을 사용한 홍보 이미지."]],"note":"Google Play에서 정식 출시된 Android 앱입니다.","operationalStatus":"서비스 중","kind":"Android 앱"},
   {"id":"mori-cam","name":"MORI CAM","description":"컬러·필름 효과로 사진을 찍고 네컷 사진을 만들어요.","url":"https://play.google.com/store/apps/details?id=com.moricam.app","linkLabel":"Google Play","format":"phones","images":[["final/mori-cam-camera-20261114.png","MORI CAM 실제 카메라 UI. 레몬과 파란 화병 샘플 미리보기."],["final/mori-cam-four-shot-20261114.png","MORI CAM 실제 네컷 사진 저장·공유 UI. 인물 사진이 아닌 샘플 이미지."]],"note":"대한민국 Google Play에서 정식 출시된 Android 앱입니다.","operationalStatus":"서비스 중","kind":"Android 앱"},
   {"id":"mirror-focus","name":"미러루","description":"눈과 눈썹 등 얼굴 부위를 확대하고 양쪽을 비교할 수 있는 거울 앱이에요.","url":"https://play.google.com/store/apps/details?id=kr.suyong.mirrorfocus","linkLabel":"Google Play","format":"phones","images":[["final/mirror_brows_stack_20261204.png","미러루 눈썹 위아래 비교 화면을 보여주는 익명 도식"]],"operationalStatus":"서비스 중","kind":"Android 앱"},
+  {"id":"salary-clock","name":"월급도둑","description":"출퇴근 시간을 기록하고 오늘 번 급여를 실시간으로 확인해요.","url":"https://play.google.com/store/apps/details?id=com.allrightsoft.clockinout","linkLabel":"Google Play","format":"phones","images":[["final/salary-clock-20261219.png","월급도둑의 근무 시간과 급여 예시 화면"]],"operationalStatus":"서비스 중","kind":"Android 앱"},
+  {"id":"doll-toss","name":"클로 갤러리","description":"3D 집게로 인형을 뽑고, 모은 인형을 진열장에 원하는 대로 배치해요.","url":"https://tndud2505-ops.itch.io/claw-gallery","linkLabel":"itch.io에서 플레이","images":[["final/claw-gallery-20261220.jpg","클로 갤러리에서 집게로 봉제인형을 조준하는 화면"]],"operationalStatus":"서비스 중","kind":"웹 게임"},
   {"id":"k-stock","name":"K Stock","description":"국내 주식을 종목·테마로 찾고, 차트와 보조지표로 비교해 보세요.","url":null,"images":[["final/k-stock-chart-20261113.png","K Stock 실제 LG전자 상세 차트와 이동평균선·거래량·공시일 화면"]],"operationalStatus":"폐기","kind":"웹 서비스","linkLabel":"서비스 중지"},
   {"id":"jira","name":"Jira Obsidian","description":"Epic·Task·Subtask를 트리와 맵으로 펼쳐 보고, 업무 사이의 연결 관계를 살펴보세요. 선택한 이슈의 설명과 댓글을 확인하고 Jira 원문으로 바로 이동할 수 있습니다.","url":null,"format":"dark","images":[["jira-context-map-20260909.png","Jira 예시 프로젝트의 이슈 트리와 관계 맵"]],"operationalStatus":"폐기","kind":"Jira 앱","linkLabel":"서비스 중지"},
   {"id":"coteepet","name":"COTEEPET","description":"작업 화면의 Codex Pet 캐릭터를 검색하고, 동작을 미리 확인해 패키지를 내려받던 웹 카탈로그입니다.","url":null,"images":[["coteepet-20261011.png","COTEEPET의 캐릭터 검색과 동작 미리보기 카탈로그"]],"operationalStatus":"폐기","kind":"웹 카탈로그","linkLabel":"서비스 중지"},
   {"id":"emotown","name":"EMOTOWN","description":"디자인과 콘텐츠에 쓰는 이모티콘 세트를 둘러보고, 이미지 묶음을 내려받던 웹 갤러리입니다.","url":null,"images":[["emotown-20261011.png","EMOTOWN의 이모티콘 세트 검색과 갤러리"]],"operationalStatus":"폐기","kind":"웹 갤러리","linkLabel":"서비스 중지"},
   {"id":"virtual-mcu","name":"Virtual MCU","description":"브라우저에서 C 펌웨어와 MCU·모터 회로의 제어 흐름을 연결하는 웹 실습 도구입니다. 핀과 레지스터, H-Bridge의 신호 경로를 따라가는 임베디드 제어 환경입니다.","url":"https://virtual-mcu-training-env.pages.dev/","images":[["final/virtual-mcu-20261113.png","Virtual MCU의 모터 회로와 MCU 핀·레지스터 탐색 화면"]],"operationalStatus":"검토 중","kind":"웹 실습 도구","linkLabel":"검토용 화면"},
-  {"id":"chat-analysis","name":"대화 분석","description":"카카오톡에서 내보낸 TXT의 통계와 표현, 이야기의 연결을 살펴보는 앱입니다. 분석 결과와 원문 근거를 연결하는 흐름을 개발하고 있습니다.","url":"https://saigyeol-chat-analysis.tndud2503.workers.dev/","images":[["chat-analysis-sample-20260908.png","실제 개인 대화 대신 가상 대화로 구성한 통계·대화 연결 예시"]],"note":"개발 중 · 감정이나 관계를 확정하는 진단 도구는 아닙니다.","operationalStatus":"검토 중","kind":"앱","linkLabel":"검토용 화면"},
-  {"id":"doll-toss","name":"Doll Toss","description":"3D 집게를 조작해 인형을 뽑고, 획득한 인형을 책장에 전시하는 게임을 만들고 있습니다.","url":null,"images":[["final/doll-toss-intro-20261113.png","Doll Toss 개발 중 3D 인형뽑기 게임의 실제 소개 화면. 공개 플레이 화면이 아닙니다."]],"operationalStatus":"검토 중","kind":"3D 게임","note":"개발 중"}
+  {"id":"chat-analysis","name":"대화 분석","description":"카카오톡에서 내보낸 TXT의 통계와 표현, 이야기의 연결을 살펴보는 앱입니다. 분석 결과와 원문 근거를 연결하는 흐름을 개발하고 있습니다.","url":"https://saigyeol-chat-analysis.tndud2503.workers.dev/","images":[["chat-analysis-sample-20260908.png","실제 개인 대화 대신 가상 대화로 구성한 통계·대화 연결 예시"]],"note":"개발 중 · 감정이나 관계를 확정하는 진단 도구는 아닙니다.","operationalStatus":"검토 중","kind":"앱","linkLabel":"검토용 화면"}
 ];
 const siteLocale=window.SiteI18n;
 const t=siteLocale.t;
@@ -38,7 +39,8 @@ function productImages(product){
   return product.images.map(([file,alt])=>{
     const img=new Image();
     img.src='assets/'+file;
-    img.alt=siteLocale.locale==='ko-KR'?alt:t('제품 소개 이미지')+' · '+t(product.name);
+    const translatedAlt=t(alt);
+    img.alt=siteLocale.locale==='ko-KR'||translatedAlt!==alt?translatedAlt:t('제품 소개 이미지')+' · '+t(product.name);
     img.decoding='async';
     return img;
   });
