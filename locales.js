@@ -338,10 +338,10 @@
     "KakaoTalk से निकली TXT फ़ाइलों के आँकड़े, अभिव्यक्तियाँ और बातचीत के संबंध समझकर परिणाम मूल पाठ से जोड़ने वाला विकसित हो रहा ऐप।"
   ],
   "월급도둑": [
-    "Clock In / Out",
-    "Clock In / Out",
-    "Clock In / Out",
-    "Clock In / Out"
+    "Salary Clock",
+    "Relógio Salarial",
+    "給料時計",
+    "Salary Clock"
   ],
   "클로 갤러리": [
     "Claw Gallery",
@@ -374,10 +374,10 @@
     "3D पंजे से मुलायम खिलौने उठाएँ और उन्हें अपनी पसंद से शोकेस में सजाएँ।"
   ],
   "월급도둑의 근무 시간과 급여 예시 화면": [
-    "Sample hours worked and earnings in Clock In / Out",
-    "Exemplo de horas trabalhadas e ganhos no Clock In / Out",
-    "Clock In / Outの勤務時間と給与の表示例",
-    "Clock In / Out में काम के समय और कमाई का उदाहरण"
+    "Sample hours worked and earnings in Salary Clock",
+    "Exemplo de horas trabalhadas e ganhos no Relógio Salarial",
+    "給料時計の勤務時間と給与の表示例",
+    "Salary Clock में काम के समय और कमाई का उदाहरण"
   ],
   "클로 갤러리에서 집게로 봉제인형을 조준하는 화면": [
     "Aiming the claw at plush toys in Claw Gallery",
@@ -392,16 +392,16 @@
     "AllrightSoft · ऐप, वेब सेवाएँ और गेम"
   ],
   "트레인갤러리, 유즈픽(USED PICK), 우리여정, 모리캠(MORI CAM), 미러루, 월급도둑(Clock In / Out), 클로 갤러리(Claw Gallery)의 주요 기능과 화면을 확인하세요.": [
-    "Explore Train Gallery, USED PICK, Our Journey, MORI CAM, Mirroru, Clock In / Out and Claw Gallery by AllrightSoft.",
-    "Conheça Train Gallery, USED PICK, Nossa Jornada, MORI CAM, Mirroru, Clock In / Out e Claw Gallery da AllrightSoft.",
-    "AllrightSoftのTrain Gallery、USED PICK、私たちの旅、モリカム、ミラール、Clock In / Out、Claw Galleryの機能と画面をご覧ください。",
-    "AllrightSoft के Train Gallery, USED PICK, हमारा सफ़र, मोरी कैम, मिररू, Clock In / Out और Claw Gallery देखें।"
+    "Explore Train Gallery, USED PICK, Our Journey, MORI CAM, Mirroru, Salary Clock and Claw Gallery by AllrightSoft.",
+    "Conheça Train Gallery, USED PICK, Nossa Jornada, MORI CAM, Mirroru, Relógio Salarial e Claw Gallery da AllrightSoft.",
+    "AllrightSoftのTrain Gallery、USED PICK、私たちの旅、モリカム、ミラール、給料時計、Claw Galleryの機能と画面をご覧ください。",
+    "AllrightSoft के Train Gallery, USED PICK, हमारा सफ़र, मोरी कैम, मिररू, Salary Clock और Claw Gallery देखें।"
   ],
   "월급도둑으로 오늘 번 급여를 확인하고 클로 갤러리에서 인형을 뽑아 보세요. AllrightSoft의 앱과 웹 서비스를 한곳에서 만나보세요.": [
-    "Track today’s earnings in Clock In / Out and collect plush toys in Claw Gallery. Explore AllrightSoft apps and web services.",
-    "Veja quanto ganhou hoje no Clock In / Out e colecione bichinhos no Claw Gallery. Conheça os apps e serviços web da AllrightSoft.",
-    "Clock In / Outで今日の稼ぎを確認したり、Claw Galleryでぬいぐるみを集めたり。AllrightSoftのアプリとウェブサービスをご覧ください。",
-    "Clock In / Out में आज की कमाई देखें और Claw Gallery में खिलौने इकट्ठे करें। AllrightSoft के ऐप और वेब सेवाएँ देखें।"
+    "Track today’s earnings in Salary Clock and collect plush toys in Claw Gallery. Explore AllrightSoft apps and web services.",
+    "Veja quanto ganhou hoje no Relógio Salarial e colecione bichinhos no Claw Gallery. Conheça os apps e serviços web da AllrightSoft.",
+    "給料時計で今日の稼ぎを確認したり、Claw Galleryでぬいぐるみを集めたり。AllrightSoftのアプリとウェブサービスをご覧ください。",
+    "Salary Clock में आज की कमाई देखें और Claw Gallery में खिलौने इकट्ठे करें। AllrightSoft के ऐप और वेब सेवाएँ देखें।"
   ],
   "트레인갤러리 운동 기록 화면": [
     "Train Gallery workout calendar",
@@ -422,16 +422,16 @@
     "Making Dreamer · ऐप, वेब सेवाएँ और गेम"
   ],
   "우리여정, 미러루, 월급도둑, 모리캠, 트레인갤러리, 유즈픽의 Google Play 링크와 유즈픽 웹, 클로 갤러리 itch.io 게임을 한곳에 모았어요.": [
-    "Find Our Journey, Mirroru, Clock In / Out, MORI CAM, Train Gallery and USED PICK on Google Play. Open USED PICK on the web or play Claw Gallery on itch.io.",
-    "Encontre Nossa Jornada, Mirroru, Clock In / Out, MORI CAM, Train Gallery e USED PICK no Google Play. Acesse o site do USED PICK ou jogue Claw Gallery no itch.io.",
-    "私たちの旅、ミラール、Clock In / Out、モリカム、Train Gallery、USED PICKのGoogle Playリンクと、USED PICKのウェブ版、itch.ioのClaw Galleryをまとめました。",
-    "Google Play पर हमारा सफ़र, मिररू, Clock In / Out, मोरी कैम, Train Gallery और USED PICK पाएँ। वेब पर USED PICK खोलें या itch.io पर Claw Gallery खेलें।"
+    "Find Our Journey, Mirroru, Salary Clock, MORI CAM, Train Gallery and USED PICK on Google Play. Open USED PICK on the web or play Claw Gallery on itch.io.",
+    "Encontre Nossa Jornada, Mirroru, Relógio Salarial, MORI CAM, Train Gallery e USED PICK no Google Play. Acesse o site do USED PICK ou jogue Claw Gallery no itch.io.",
+    "私たちの旅、ミラール、給料時計、モリカム、Train Gallery、USED PICKのGoogle Playリンクと、USED PICKのウェブ版、itch.ioのClaw Galleryをまとめました。",
+    "Google Play पर हमारा सफ़र, मिररू, Salary Clock, मोरी कैम, Train Gallery और USED PICK पाएँ। वेब पर USED PICK खोलें या itch.io पर Claw Gallery खेलें।"
   ],
   "월급도둑은 Google Play에서, 클로 갤러리는 itch.io에서 만나보세요.": [
-    "Get Clock In / Out on Google Play and play Claw Gallery on itch.io.",
-    "Baixe Clock In / Out no Google Play e jogue Claw Gallery no itch.io.",
-    "Clock In / OutはGoogle Playで、Claw Galleryはitch.ioでお楽しみください。",
-    "Google Play पर Clock In / Out पाएँ और itch.io पर Claw Gallery खेलें।"
+    "Get Salary Clock on Google Play and play Claw Gallery on itch.io.",
+    "Baixe Relógio Salarial no Google Play e jogue Claw Gallery no itch.io.",
+    "給料時計はGoogle Playで、Claw Galleryはitch.ioでお楽しみください。",
+    "Google Play पर Salary Clock पाएँ और itch.io पर Claw Gallery खेलें।"
   ],
   "직접 만든 앱과 웹 서비스, 게임을 만나보세요.": [
     "Explore my apps, web services and games.",
