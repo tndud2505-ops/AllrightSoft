@@ -159,3 +159,11 @@ the sitemap was submitted successfully with one discovered page. Naver ownership
 verification, sitemap registration and homepage collection request completed
 November 11. Registration does not guarantee ranking or immediate recrawling.
 Keep the issued Naver token and public proof files in future releases.
+
+## Downloads and support
+
+Use /support/ for the product directory. Publish authorized public APKs here under unique product-version tags. Keep previews marked as prereleases. Update the product link in support/index.html to the verified versioned asset. Never use a repository-wide latest link across products.
+
+Keep historical links in MORI-CAM-Downloads, Train-Gallery-Downloads and dulharu-android. Train-Gallery-Support also hosts Yeobaek Memo policy pages. Keep existing Play, account deletion, app-ads.txt and profile URLs intact.
+
+Jira integration is discontinued. Preserve [support](https://tndud2505-ops.github.io/jira-obsidian-support/support.html), [terms](https://tndud2505-ops.github.io/jira-obsidian-support/terms.html), [privacy](https://tndud2505-ops.github.io/jira-obsidian-support/privacy.html), [security](https://tndud2505-ops.github.io/jira-obsidian-support/security.html), [docs](https://tndud2505-ops.github.io/jira-obsidian-support/docs.html) and [Issues](https://github.com/tndud2505-ops/jira-obsidian-support/issues) for existing users.

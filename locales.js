@@ -4,6 +4,42 @@
   const locales = ['ko-KR', 'en-US', 'en-IN', 'pt-BR', 'ja-JP', 'hi-IN'];
   const names = ['한국어', 'English (US)', 'English (India)', 'Português (Brasil)', '日本語', 'हिन्दी'];
   const translations = {
+  "다운로드 및 고객지원": [
+    "Downloads and support",
+    "Downloads e suporte",
+    "ダウンロードとサポート",
+    "डाउनलोड और सहायता"
+  ],
+  "고객지원": [
+    "Support",
+    "Suporte",
+    "サポート",
+    "सहायता"
+  ],
+  "개인정보처리방침": [
+    "Privacy policy",
+    "Política de privacidade",
+    "プライバシーポリシー",
+    "गोपनीयता नीति"
+  ],
+  "계정 삭제 안내": [
+    "Account deletion",
+    "Excluir conta",
+    "アカウント削除",
+    "खाता हटाएँ"
+  ],
+  "여백 메모": [
+    "Yeobaek Memo",
+    "Yeobaek Memo",
+    "Yeobaek Memo",
+    "Yeobaek Memo"
+  ],
+  "APK는 Android 테스트 버전입니다. 정식 버전은 Google Play에서 설치하세요.": [
+    "These APKs are Android test builds. Install stable versions from Google Play.",
+    "Os APKs são versões de teste para Android. Instale as versões estáveis pelo Google Play.",
+    "APK は Android テスト版です。正式版は Google Play からインストールしてください。",
+    "ये APK Android के परीक्षण संस्करण हैं। स्थिर संस्करण Google Play से इंस्टॉल करें।"
+  ],
   "일상에 손이 가는 앱을 만듭니다.": ["We make apps for everyday life.", "Criamos apps para o dia a dia.", "毎日使いたくなるアプリを作ります。", "हम रोज़मर्रा के लिए ऐप बनाते हैं।"],
   "서비스 상태": ["Service status", "Status do serviço", "サービス状況", "सेवा की स्थिति"],
   "앱·서비스 선택": ["Choose an app or service", "Escolha um app ou serviço", "アプリ・サービスを選択", "ऐप या सेवा चुनें"],
