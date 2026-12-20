@@ -185,4 +185,6 @@ Publish authorized public APKs here under unique product-version tags. Keep prev
 
 Share [downloads and support](https://allrightsoftware.com/support/) for current public APKs. The individual product directories contain the support and privacy pages. Keep Play, account deletion, app-ads.txt and profile URLs intact.
 
+For private Yeobaek Memo builds, update the version and GitHub sign-in link in the same hub to point to the verified private release asset. Keep the APK in the private project. Never publish a signed storage URL.
+
 Jira integration is discontinued. Preserve [support](https://allrightsoftware.com/jira-obsidian/support.html), [terms](https://allrightsoftware.com/jira-obsidian/terms.html), [privacy](https://allrightsoftware.com/jira-obsidian/privacy.html), [security](https://allrightsoftware.com/jira-obsidian/security.html), [docs](https://allrightsoftware.com/jira-obsidian/docs.html) and [Issues](https://github.com/tndud2505-ops/AllrightSoft/issues) for existing users.

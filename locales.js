@@ -4,6 +4,14 @@
   const locales = ['ko-KR', 'en-US', 'en-IN', 'pt-BR', 'ja-JP', 'hi-IN'];
   const names = ['한국어', 'English (US)', 'English (India)', 'Português (Brasil)', '日本語', 'हिन्दी'];
   const translations = {
+  "↓ 개인용 APK": ["↓ Private APK", "↓ APK privado", "↓ 個人用 APK", "↓ निजी APK"],
+  "저장소 접근 권한이 있는 GitHub 계정으로 로그인하세요.": [
+    "Sign in with a GitHub account that has access to the repository.",
+    "Entre com uma conta do GitHub que tenha acesso ao repositório.",
+    "リポジトリにアクセスできる GitHub アカウントでログインしてください。",
+    "उस GitHub खाते से साइन इन करें जिसे रिपॉज़िटरी का ऐक्सेस है।"
+  ],
+  "Jira Obsidian 지원 문서": ["Jira Obsidian support", "Suporte do Jira Obsidian", "Jira Obsidian サポート", "Jira Obsidian सहायता"],
   "다운로드 및 고객지원": [
     "Downloads and support",
     "Downloads e suporte",
