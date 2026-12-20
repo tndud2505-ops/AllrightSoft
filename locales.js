@@ -34,12 +34,7 @@
     "Yeobaek Memo",
     "Yeobaek Memo"
   ],
-  "APK는 Android 테스트 버전입니다. 정식 버전은 Google Play에서 설치하세요.": [
-    "These APKs are Android test builds. Install stable versions from Google Play.",
-    "Os APKs são versões de teste para Android. Instale as versões estáveis pelo Google Play.",
-    "APK は Android テスト版です。正式版は Google Play からインストールしてください。",
-    "ये APK Android के परीक्षण संस्करण हैं। स्थिर संस्करण Google Play से इंस्टॉल करें।"
-  ],
+  "Google Play에서 설치한 앱은 Play에서 업데이트하세요. 트레인갤러리 85는 Test 81과 별도로 설치됩니다. 기존 기록을 보려면 Test 81을 유지하세요.": ["Update apps installed from Google Play through Play. Train Gallery 85 installs separately from Test 81. Keep Test 81 to access your existing records.", "Atualize pelo Google Play os apps instalados por lá. O Train Gallery 85 é instalado separadamente do Test 81. Mantenha o Test 81 para acessar seus registros anteriores.", "Google Play からインストールしたアプリは Google Play で更新してください。Train Gallery 85 は Test 81 とは別にインストールされます。以前の記録を見るには Test 81 を残してください。", "Google Play से इंस्टॉल किए गए ऐप वहीं से अपडेट करें। Train Gallery 85 और Test 81 अलग-अलग इंस्टॉल होते हैं। पुराने रिकॉर्ड देखने के लिए Test 81 को फ़ोन पर रखें।"],
   "일상에 손이 가는 앱을 만듭니다.": ["We make apps for everyday life.", "Criamos apps para o dia a dia.", "毎日使いたくなるアプリを作ります。", "हम रोज़मर्रा के लिए ऐप बनाते हैं।"],
   "서비스 상태": ["Service status", "Status do serviço", "サービス状況", "सेवा की स्थिति"],
   "앱·웹 서비스·게임 선택": [
