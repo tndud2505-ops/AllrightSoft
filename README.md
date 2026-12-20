@@ -183,6 +183,6 @@ Check updated links on mobile after Pages publishes. Keep existing external URLs
 
 Publish authorized public APKs here under unique product-version tags. Keep previews marked as prereleases. Update the product link in support/index.html to the verified versioned asset. Never use a repository-wide latest link across products.
 
-Keep historical links in MORI-CAM-Downloads, Train-Gallery-Downloads and dulharu-android. Train-Gallery-Support also hosts Yeobaek Memo policy pages. Keep existing Play, account deletion, app-ads.txt and profile URLs intact.
+Share [downloads and support](https://allrightsoftware.com/support/) for current public APKs. The individual product directories contain the support and privacy pages. Keep Play, account deletion, app-ads.txt and profile URLs intact.
 
-Jira integration is discontinued. Preserve [support](https://tndud2505-ops.github.io/jira-obsidian-support/support.html), [terms](https://tndud2505-ops.github.io/jira-obsidian-support/terms.html), [privacy](https://tndud2505-ops.github.io/jira-obsidian-support/privacy.html), [security](https://tndud2505-ops.github.io/jira-obsidian-support/security.html), [docs](https://tndud2505-ops.github.io/jira-obsidian-support/docs.html) and [Issues](https://github.com/tndud2505-ops/AllrightSoft/issues) for existing users.
+Jira integration is discontinued. Preserve [support](https://allrightsoftware.com/jira-obsidian/support.html), [terms](https://allrightsoftware.com/jira-obsidian/terms.html), [privacy](https://allrightsoftware.com/jira-obsidian/privacy.html), [security](https://allrightsoftware.com/jira-obsidian/security.html), [docs](https://allrightsoftware.com/jira-obsidian/docs.html) and [Issues](https://github.com/tndud2505-ops/AllrightSoft/issues) for existing users.
