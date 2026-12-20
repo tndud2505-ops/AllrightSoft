@@ -1,0 +1,48 @@
+name: Jira - Feature request
+description: Suggest a product improvement. A GitHub account and sign-in are required.
+title: "[Jira] [Feature] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the Jira workflow problem, not confidential project data. For private help without a GitHub account, email support@allrightsoftware.com.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: What is difficult or slow in the current workflow?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: What should become easier, clearer, or possible?
+    validations:
+      required: true
+  - type: textarea
+    id: current-workaround
+    attributes:
+      label: Current workaround
+      description: Optional. Explain how you handle this today.
+    validations:
+      required: false
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often would this help?
+      options:
+        - Daily
+        - Weekly
+        - Occasionally
+        - One-time need
+    validations:
+      required: true
+  - type: checkboxes
+    id: safe-content
+    attributes:
+      label: Public-content check
+      options:
+        - label: I removed passwords, tokens, personal information, and confidential Jira content from this public request.
+          required: true

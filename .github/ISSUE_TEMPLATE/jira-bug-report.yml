@@ -1,0 +1,76 @@
+name: Jira - Bug report
+description: Report a reproducible problem. A GitHub account and sign-in are required.
+title: "[Jira] [Bug] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        GitHub Issues are public. For private help without a GitHub account, email support@allrightsoftware.com. Never post passwords, tokens, personal information, or confidential Jira content.
+  - type: input
+    id: app-version
+    attributes:
+      label: App version
+      description: Find the installed version in Jira administration or the Atlassian Marketplace app details.
+      placeholder: "Example: 2.4.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: jira-environment
+    attributes:
+      label: Jira Cloud environment
+      options:
+        - Production
+        - Sandbox
+        - Other or unknown
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and operating system
+      placeholder: "Example: Chrome 140 on Windows 11"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Use sanitized example keys or descriptions when possible.
+      placeholder: |
+        1. Open...
+        2. Select...
+        3. Observe...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Observed behavior
+      description: Include exact error text after removing sensitive information.
+    validations:
+      required: true
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Impact
+      options:
+        - Blocks use of the app
+        - A major workflow is unavailable
+        - A workaround is available
+        - Minor or visual issue
+    validations:
+      required: true
+  - type: checkboxes
+    id: safe-content
+    attributes:
+      label: Public-content check
+      options:
+        - label: I removed passwords, tokens, personal information, and confidential Jira content from this public report.
+          required: true
