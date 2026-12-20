@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Obsidian Context Map for Jira setup and use · AllrightSoft</title><meta name="robots" content="noindex">
+<link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/support/document.css"></head>
+<body><main><header><a href="/">AllrightSoft</a><span>Legacy documentation · Service discontinued</span></header>
+<h1>Obsidian Context Map for Jira setup and use</h1>
+<p>Obsidian Context Map for Jira turns one Jira project's work-item hierarchy and relationships into an interactive map. This guide shows where to open the app, what appears on each part of the screen, what every control does, which connection types are supported, and how to keep a large project readable.</p>
+<p>All screenshots were captured from an installed Marketplace development build using a live Jira test site. The Jira work items are test data; the controls and results are from the running app.</p>
+<h2>1. Access and requirements</h2>
+<h3>Before you start</h3>
+<p>You need:</p>
+<ul>
+<li>a Jira Cloud site;</li>
+<li>the app installed by a Jira administrator;</li>
+<li>an active Marketplace trial or subscription; and</li>
+<li>Jira permission to view the project and work items you want to map.</li>
+</ul>
+<p>The app uses the current user's Jira permissions. It cannot reveal a project or work item that the user cannot open in Jira.</p>
+<h3>Open the app</h3>
+<ol>
+<li>Open Jira on the site where the app is installed.</li>
+<li>Open a Jira project.</li>
+<li>Select <strong>Jira Obsidian</strong> in the project navigation.</li>
+<li>If it is not visible, open the project's <strong>More</strong> or <strong>more tabs</strong> menu and select <strong>Jira Obsidian</strong>.</li>
+<li>Depending on the Jira navigation version and administrator configuration, a site-wide <strong>Jira Obsidian</strong> entry may also appear under <strong>Apps</strong>.</li>
+<li>Wait until the project name, node count, and map appear.</li>
+</ol>
+<p><img alt="The app opened with a focused Jira project map" src="assets/screenshots/01-open-app.png" /></p>
+<p><em>What appears: the selected project, the map toolbar, eight visible work items, three hierarchy lines, and a focused Task. The test project contains 12 issues in total, but unopened branches stay out of the working view.</em></p>
+<h2>2. Screen tour</h2>
+<p>The app is divided into four working areas.</p>
+<table>
+<thead>
+<tr>
+<th>Area</th>
+<th>What appears there</th>
+<th>Main use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Top toolbar</strong></td>
+<td>Project selector, panel buttons, counts, line toggles, and highlight depth</td>
+<td>Change the project or control the current view.</td>
+</tr>
+<tr>
+<td><strong>Jira List</strong></td>
+<td>A collapsible parent-child tree with issue keys, titles, types, and relationship counts</td>
+<td>Find an issue and control which hierarchy branches are visible.</td>
+</tr>
+<tr>
+<td><strong>Context Map</strong></td>
+<td>Issue nodes, hierarchy lines, Jira-created links, app-created relationships, and connection handles</td>
+<td>Explore context and create or inspect relationships.</td>
+</tr>
+<tr>
+<td><strong>Detail panel</strong></td>
+<td>Selected issue key, title, Jira fields, description, comments, and issue actions</td>
+<td>Read the issue without leaving the map.</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="An Epic, Task, and Subtask hierarchy with the Jira List open" src="assets/screenshots/02-select-project.png" /></p>
+<p><em>Observed result: the <code>SAM1-5</code> Epic branch is open, <code>SAM1-10</code> appears beneath it as a Task, and <code>SAM1-11</code> and <code>SAM1-12</code> appear beneath the Task as Subtasks. Eight of the project's 12 issues are shown in the Jira List, while unrelated branches remain collapsed.</em></p>
+<h2>3. Buttons and controls</h2>
+<h3>Project and navigation</h3>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>Location</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Project</strong></td>
+<td>Top-left selector</td>
+<td>Loads another Jira project that the current user can access. One project is mapped at a time.</td>
+</tr>
+<tr>
+<td><strong>Jira List</strong></td>
+<td>Top toolbar</td>
+<td>Opens or closes the issue hierarchy panel. Selecting a row focuses the same issue on the map.</td>
+</tr>
+<tr>
+<td><strong>⇑ Collapse all</strong></td>
+<td>Beside <strong>Jira List</strong></td>
+<td>Hides all expanded descendant branches and reduces the visible map.</td>
+</tr>
+<tr>
+<td><strong>⇓ Expand all</strong></td>
+<td>Beside <strong>Jira List</strong></td>
+<td>Expands all available hierarchy branches. Large projects may become crowded.</td>
+</tr>
+<tr>
+<td><strong>Detail</strong></td>
+<td>Top toolbar</td>
+<td>Opens or closes the selected issue's read-only detail panel.</td>
+</tr>
+<tr>
+<td><strong>Node and link count</strong></td>
+<td>Top toolbar</td>
+<td>Reports the nodes and lines currently visible on the canvas.</td>
+</tr>
+</tbody>
+</table>
+<h3>Map visibility and focus</h3>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>Location</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Parent-child</strong></td>
+<td><strong>Map lines</strong> group</td>
+<td>Shows or hides Jira Epic, Task, and Subtask hierarchy lines.</td>
+</tr>
+<tr>
+<td><strong>Existing Jira links</strong></td>
+<td><strong>Map lines</strong> group</td>
+<td>Shows or hides native Jira issue links. These links are read-only in the app.</td>
+</tr>
+<tr>
+<td><strong>Highlight Off</strong></td>
+<td>Top-right group</td>
+<td>Shows all visible nodes at normal emphasis.</td>
+</tr>
+<tr>
+<td><strong>Highlight 1</strong></td>
+<td>Top-right group</td>
+<td>Emphasizes the selected issue and its immediate connections.</td>
+</tr>
+<tr>
+<td><strong>Highlight 2 / 3</strong></td>
+<td>Top-right group</td>
+<td>Emphasizes a wider two-step or three-step neighborhood.</td>
+</tr>
+<tr>
+<td>Node</td>
+<td>Context Map</td>
+<td>Selects and focuses that Jira work item.</td>
+</tr>
+<tr>
+<td><strong>+1 / +3</strong> branch badge</td>
+<td>Parent node</td>
+<td>Expands hidden descendants for that branch. The number is the hidden descendant count.</td>
+</tr>
+<tr>
+<td><strong>−</strong> branch badge</td>
+<td>Expanded parent node</td>
+<td>Collapses that branch.</td>
+</tr>
+<tr>
+<td>Blue <strong>+</strong></td>
+<td>Focused node</td>
+<td>Starts an app-created relationship from that source issue.</td>
+</tr>
+</tbody>
+</table>
+<h3>Mouse and panel actions</h3>
+<table>
+<thead>
+<tr>
+<th>Action</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Drag empty canvas space</td>
+<td>Pans the map.</td>
+</tr>
+<tr>
+<td>Mouse wheel or trackpad gesture</td>
+<td>Zooms the map.</td>
+</tr>
+<tr>
+<td>Select a Jira List row or map node</td>
+<td>Focuses the same issue in both places.</td>
+</tr>
+<tr>
+<td>Double-click a parent node</td>
+<td>Expands or collapses its descendants.</td>
+</tr>
+<tr>
+<td>Select a relationship line or relationship chip</td>
+<td>Opens the relationship inspector.</td>
+</tr>
+<tr>
+<td>Select <strong>Open in Jira</strong> in the Detail panel</td>
+<td>Opens the full Jira issue page.</td>
+</tr>
+<tr>
+<td>Select <strong>×</strong> on a side panel</td>
+<td>Closes the panel and returns space to the map.</td>
+</tr>
+</tbody>
+</table>
+<h2>4. Keep a large project readable</h2>
+<p>The Context Map loads project work items the current user can access. When a project has many issues, narrow the visible context before opening both side panels.</p>
+<ol>
+<li>Open <strong>Jira List</strong>.</li>
+<li>Select <strong>⇑ Collapse all</strong>.</li>
+<li>Expand only the branch you need with its <strong>+number</strong> badge.</li>
+<li>Select the issue you are investigating.</li>
+<li>Use <strong>Highlight 1</strong> for immediate neighbors, or <strong>2 / 3</strong> when more context is needed.</li>
+<li>Temporarily hide <strong>Parent-child</strong> or <strong>Existing Jira links</strong> if one line type is not relevant.</li>
+<li>Close <strong>Jira List</strong> or <strong>Detail</strong> when you need more canvas width.</li>
+</ol>
+<p>Highlighting is a visual focus aid, not a Jira data filter. Collapsing branches changes which hierarchy nodes are visible. The current screen does not provide a text-search or JQL-filter control.</p>
+<h2>5. Connection categories</h2>
+<p>The map combines Jira-owned structure with relationships stored by the app.</p>
+<h3>A. Jira hierarchy</h3>
+<table>
+<thead>
+<tr>
+<th>Connection</th>
+<th>Meaning</th>
+<th>Direction</th>
+<th>Managed in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Parent-child</strong></td>
+<td>Jira Epic, Task, and Subtask hierarchy</td>
+<td>Parent → child</td>
+<td>Jira. The app only displays or hides it.</td>
+</tr>
+</tbody>
+</table>
+<p>Parent-child lines appear automatically when the hierarchy exists in Jira. Change a work item's parent on the Jira issue page.</p>
+<h3>B. Existing Jira issue links</h3>
+<table>
+<thead>
+<tr>
+<th>Connection</th>
+<th>Meaning</th>
+<th>Direction</th>
+<th>Managed in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Existing Jira links</strong></td>
+<td>Native Jira links such as blocks, is blocked by, duplicates, or relates to</td>
+<td>Defined by the Jira link type</td>
+<td>Jira. They are read-only in the app.</td>
+</tr>
+</tbody>
+</table>
+<p>Enable <strong>Existing Jira links</strong> to show these lines. The app does not rename, edit, or delete Jira-owned links.</p>
+<h3>C. App-created relationships</h3>
+<table>
+<thead>
+<tr>
+<th>Connection button</th>
+<th>Meaning</th>
+<th>Direction</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Prerequisite</strong></td>
+<td>The source must be resolved before the target can proceed.</td>
+<td>Source → target</td>
+<td><code>SAM1-12 → SAM1-4</code>: SAM1-12 is a prerequisite for SAM1-4.</td>
+</tr>
+<tr>
+<td><strong>Relates to</strong></td>
+<td>The two work items are associated without dependency or proof.</td>
+<td>Non-directional</td>
+<td><code>SAM1-12 ↔ SAM1-4</code>: the Subtask and Epic are related.</td>
+</tr>
+<tr>
+<td><strong>Confirms</strong></td>
+<td>The source provides verification or evidence for the target.</td>
+<td>Source → target</td>
+<td><code>SAM1-12 → SAM1-4</code>: SAM1-12 confirms SAM1-4. The saved inspector describes this as <code>verifies</code>.</td>
+</tr>
+</tbody>
+</table>
+<p>App-created relationships are stored in Atlassian Forge hosted storage. Both endpoints must be different work items in the same selected project, and the current user must be able to access both.</p>
+<h2>6. Create a relationship</h2>
+<ol>
+<li>Select the issue that should be the source.</li>
+<li>Select the blue <strong>+</strong> on that source node.</li>
+<li>Select the target node. Other visible nodes show blue target handles while this mode is active.</li>
+<li>Choose <strong>Prerequisite</strong>, <strong>Relates to</strong>, or <strong>Confirms</strong> from the menu between the two nodes.</li>
+<li>The relationship saves immediately. The toolbar link count and relationship count update after the save finishes.</li>
+</ol>
+<p>You can also drag from the source connection handle to the target and then choose the relationship type.</p>
+<p><img alt="The three relationship buttons after choosing source and target" src="assets/screenshots/04-create-relationship.png" /></p>
+<p><em>What appears: <code>SAM1-12</code> is the Subtask source, <code>SAM1-4</code> is the Epic target, and the exact supported relationship buttons appear at the connection midpoint.</em></p>
+<h2>7. Inspect or delete a relationship</h2>
+<ol>
+<li>Select a relationship line, or select a relationship chip under <strong>Focused relationships</strong>.</li>
+<li>Read the origin, source issue, relationship type, and target issue in the inspector.</li>
+<li>App-created relationships show origin <strong>Obsidian</strong> and a <strong>Delete link</strong> button.</li>
+<li>Confirm both endpoints before selecting <strong>Delete link</strong>. Deletion is immediate and has no undo action.</li>
+<li>Jira-created links do not show <strong>Delete link</strong>. Open the issue in Jira to manage them.</li>
+</ol>
+<p><img alt="The relationship inspector with Delete link" src="assets/screenshots/05-inspect-relationship.png" /></p>
+<p><em>Observed result: a temporary <code>SAM1-12 related SAM1-4</code> relationship increased the visible line count from three to four. The inspector identified the relationship as Obsidian-owned and offered </em><em>Delete link</em><em>. After capture, the temporary relationship was deleted and the working view returned to eight nodes and three lines.</em></p>
+<h2>8. Read an issue without leaving the map</h2>
+<ol>
+<li>Select a Jira List row or map node.</li>
+<li>Select <strong>Detail</strong>.</li>
+<li>The right panel shows the issue key and title, collapsible Jira details, description, and comments.</li>
+<li>Use the external-link action to <strong>Open in Jira</strong> when you need to edit fields, status, assignee, description, or comments.</li>
+<li>Select <strong>×</strong> to close the panel.</li>
+</ol>
+<p><img alt="The Jira List, focused map node, and Detail panel" src="assets/screenshots/03-explore-context-map.png" /></p>
+<p><em>What appears: the <code>SAM1-10</code> Task selected beneath its Epic, both Subtasks directly below it, the matching node in the center, and Jira-provided issue content in the read-only Detail panel on the right. Jira content can appear in the Jira user's configured language.</em></p>
+<h2>9. Supported features and current limits</h2>
+<h3>Supported</h3>
+<ul>
+<li>Jira Cloud projects available to the current user;</li>
+<li>Epic, Task, and Subtask hierarchy visualization;</li>
+<li>optional display of existing Jira issue links;</li>
+<li>app-created <strong>Prerequisite</strong>, <strong>Relates to</strong>, and <strong>Confirms</strong> relationships;</li>
+<li>Jira List and map selection synchronization;</li>
+<li>read-only issue details, descriptions, and comments;</li>
+<li>pan, zoom, branch expansion, branch collapse, and connection-depth highlighting;</li>
+<li>direct navigation to the full Jira issue; and</li>
+<li>Atlassian Forge hosted execution and relationship storage.</li>
+</ul>
+<h3>Current limits</h3>
+<ul>
+<li>one selected Jira project is mapped at a time;</li>
+<li>app-created relationships cannot connect work items from different projects;</li>
+<li>Jira fields, status, assignee, description, and comments are not edited in the app;</li>
+<li>Jira-owned issue links cannot be deleted in the app;</li>
+<li>relationship deletion has no undo action;</li>
+<li>there is no text-search or JQL-filter control on the current Context Map screen; and</li>
+<li>the app does not bypass Jira permissions or send Jira content to an external AI service.</li>
+</ul>
+<h2>10. Troubleshooting</h2>
+<h3>The app is missing from Jira</h3>
+<ul>
+<li>Confirm that a Jira administrator installed it on the current Jira Cloud site.</li>
+<li>Check the project navigation, its <strong>More</strong> menu, and Jira's <strong>Apps</strong> navigation.</li>
+<li>Ask the administrator to confirm that the Marketplace trial or subscription is active.</li>
+</ul>
+<h3>The app shows “Subscription required”</h3>
+<p>Ask a Jira administrator to start a Marketplace trial or activate the subscription, then reopen the app.</p>
+<h3>The map does not load, or Jira returns 401, 403, or a fetch error</h3>
+<ol>
+<li>Confirm that you are signed in to the correct Jira Cloud site.</li>
+<li>Confirm that you can open the selected project and affected work item directly in Jira.</li>
+<li>Reload Jira, reopen the app, and select the project again.</li>
+<li>If the error continues, contact support with the app version, approximate time, browser, safe reproduction steps, and exact error text. Do not send passwords, tokens, or confidential Jira content.</li>
+</ol>
+<h3>A project or work item is missing</h3>
+<ul>
+<li>Select the correct project.</li>
+<li>Confirm that the current Jira user can browse the project and open the work item directly in Jira.</li>
+<li>Ask a Jira administrator to review project permissions if the access result is unexpected.</li>
+</ul>
+<h3>A relationship cannot be created</h3>
+<ul>
+<li>Use two different work items in the selected project.</li>
+<li>Confirm that you can open both work items in Jira.</li>
+<li>Wait for the current save to finish before starting another relationship.</li>
+<li>Reload the map before retrying if the prior save returned an error.</li>
+</ul>
+<h3>A relationship cannot be removed</h3>
+<p>Only app-created relationships can be removed in the Context Map. Existing Jira links must be managed in Jira. You also need access to both relationship endpoints.</p>
+<h2>Get support</h2>
+<p>Start at the <a href="support.html">Support page</a>. Email support is available at <a href="mailto:support@allrightsoftware.com">support@allrightsoftware.com</a> without a GitHub account. Public <a href="https://github.com/tndud2505-ops/jira-obsidian-support/issues">GitHub Issues</a> require a GitHub account and sign-in; when signed out, GitHub may show <strong>Issue creation is restricted</strong>.</p>
+<p>For suspected vulnerabilities, follow the private reporting instructions in the <a href="security.html">Security Policy</a>.</p>
+<p>See also the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.</p>
+<footer><a href="/support/">AllrightSoft · Support</a></footer></main></body></html>

@@ -170,7 +170,18 @@ Keep the issued Naver token and public proof files in future releases.
 
 ## Downloads and support
 
-Use /support/ for the product directory. Publish authorized public APKs here under unique product-version tags. Keep previews marked as prereleases. Update the product link in support/index.html to the verified versioned asset. Never use a repository-wide latest link across products.
+Edit the deployed HTML in the product directory on main. GitHub Pages serves /<product>/ at https://allrightsoftware.com/. Use /support/ for the product directory.
+
+| Directory | Files to edit |
+| --- | --- |
+| train-gallery, yeobaek-memo | index.html, support.html, privacy.html |
+| mori-cam | index.html, support.html, privacy.html, qr-privacy.html |
+| woori-journey | index.html, privacy.html, privacy-locale.js. Leave account deletion on the live application. |
+| jira-obsidian | index.html, docs.html, support.html, terms.html, privacy.html, security.html. Keep noindex and the legacy Issues channel. |
+
+Check updated links on mobile after Pages publishes. Keep existing external URLs reachable for older app versions. A site push alone does not change Play or Marketplace settings.
+
+Publish authorized public APKs here under unique product-version tags. Keep previews marked as prereleases. Update the product link in support/index.html to the verified versioned asset. Never use a repository-wide latest link across products.
 
 Keep historical links in MORI-CAM-Downloads, Train-Gallery-Downloads and dulharu-android. Train-Gallery-Support also hosts Yeobaek Memo policy pages. Keep existing Play, account deletion, app-ads.txt and profile URLs intact.
 
