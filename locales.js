@@ -376,6 +376,24 @@
     "3Dクレーンでぬいぐるみをつかみ、集めたぬいぐるみを好きなように棚に飾れます。",
     "3D पंजे से मुलायम खिलौने उठाएँ और उन्हें अपनी पसंद से शोकेस में सजाएँ।"
   ],
+  "글·사진·손글씨와 스티커를 한 장에 모으고 기기에 저장하는 디지털 공책이에요.": [
+    "A digital notebook stored on your device for writing, photos, handwriting and stickers.",
+    "Um caderno digital salvo no aparelho para textos, fotos, escrita à mão e adesivos.",
+    "文字・写真・手書き・ステッカーを1ページにまとめて端末に保存できるデジタルノートです。",
+    "टेक्स्ट, फोटो, हस्तलेखन और स्टिकर को एक पेज पर सहेजने वाली डिजिटल नोटबुक।"
+  ],
+  "여백 메모 줄공책에 작은 메모지를 배치하고 형광펜과 손글씨로 강조한 예시 화면": [
+    "Sample ruled notebook page in Yeobaek Memo with a compact sticky note and handwritten highlights",
+    "Exemplo de página pautada no Yeobaek Memo com nota adesiva compacta e destaques à mão",
+    "Yeobaek Memoの罫線ノートに小さな付箋と手書きハイライトを配置した表示例",
+    "Yeobaek Memo में छोटे स्टिकी नोट और हस्तलिखित हाइलाइट वाला उदाहरण पेज"
+  ],
+  "여백 메모의 할 일·일상·일정 스티커 선택 화면": [
+    "Sticker and template picker for tasks, daily logs and schedules in Yeobaek Memo",
+    "Seleção de adesivos e modelos para tarefas, rotina e agenda no Yeobaek Memo",
+    "Yeobaek Memoのタスク・日常・予定ステッカー選択画面",
+    "Yeobaek Memo में कार्य, दैनिक और शेड्यूल स्टिकर चयन स्क्रीन"
+  ],
   "월급도둑의 근무 시간과 급여 예시 화면": [
     "Sample hours worked and earnings in Salary Clock",
     "Exemplo de horas trabalhadas e ganhos no Relógio Salarial",
@@ -394,17 +412,17 @@
     "AllrightSoft・アプリ、ウェブサービス、ゲーム",
     "AllrightSoft · ऐप, वेब सेवाएँ और गेम"
   ],
-  "트레인갤러리, 유즈픽(USED PICK), 우리여정, 모리캠(MORI CAM), 미러루, 월급도둑(Clock In / Out), 클로 갤러리(Claw Gallery)의 주요 기능과 화면을 확인하세요.": [
-    "Explore Train Gallery, USED PICK, Our Journey, MORI CAM, Mirroru, Salary Clock and Claw Gallery by AllrightSoft.",
-    "Conheça Train Gallery, USED PICK, Nossa Jornada, MORI CAM, Mirroru, Relógio Salarial e Claw Gallery da AllrightSoft.",
-    "AllrightSoftのTrain Gallery、USED PICK、私たちの旅、モリカム、ミラール、給料時計、Claw Galleryの機能と画面をご覧ください。",
-    "AllrightSoft के Train Gallery, USED PICK, हमारा सफ़र, मोरी कैम, मिररू, Salary Clock और Claw Gallery देखें।"
+  "트레인갤러리, 유즈픽(USED PICK), 우리여정, 모리캠(MORI CAM), 미러루, 월급도둑(Clock In / Out), 클로 갤러리(Claw Gallery), 여백 메모(Yeobaek Memo)의 주요 기능과 화면을 확인하세요.": [
+    "Explore Train Gallery, USED PICK, Our Journey, MORI CAM, Mirroru, Salary Clock, Claw Gallery and Yeobaek Memo by AllrightSoft.",
+    "Conheça Train Gallery, USED PICK, Nossa Jornada, MORI CAM, Mirroru, Relógio Salarial, Claw Gallery e Yeobaek Memo da AllrightSoft.",
+    "AllrightSoftのTrain Gallery、USED PICK、私たちの旅、モリカム、ミラール、給料時計、Claw Gallery、Yeobaek Memoの機能と画面をご覧ください。",
+    "AllrightSoft के Train Gallery, USED PICK, हमारा सफ़र, मोरी कैम, मिररू, Salary Clock, Claw Gallery और Yeobaek Memo देखें।"
   ],
-  "월급도둑으로 오늘 번 급여를 확인하고 클로 갤러리에서 인형을 뽑아 보세요. AllrightSoft의 앱과 웹 서비스를 한곳에서 만나보세요.": [
-    "Track today’s earnings in Salary Clock and collect plush toys in Claw Gallery. Explore AllrightSoft apps and web services.",
-    "Veja quanto ganhou hoje no Relógio Salarial e colecione bichinhos no Claw Gallery. Conheça os apps e serviços web da AllrightSoft.",
-    "給料時計で今日の稼ぎを確認したり、Claw Galleryでぬいぐるみを集めたり。AllrightSoftのアプリとウェブサービスをご覧ください。",
-    "Salary Clock में आज की कमाई देखें और Claw Gallery में खिलौने इकट्ठे करें। AllrightSoft के ऐप और वेब सेवाएँ देखें।"
+  "여백 메모로 공책과 메모지를 꾸미고, 월급도둑과 클로 갤러리 등 AllrightSoft의 앱과 웹 서비스를 한곳에서 만나보세요.": [
+    "Write and decorate notebooks in Yeobaek Memo, and explore Salary Clock, Claw Gallery and more by AllrightSoft.",
+    "Escreva e decore cadernos no Yeobaek Memo e conheça Relógio Salarial, Claw Gallery e outros apps da AllrightSoft.",
+    "Yeobaek Memoでノートと付箋を彩り、給料時計やClaw GalleryなどAllrightSoftのアプリとサービスをご覧ください。",
+    "Yeobaek Memo में नोटबुक सजाएँ और AllrightSoft के अन्य ऐप व वेब सेवाएँ देखें।"
   ],
   "트레인갤러리 운동 기록 화면": [
     "Train Gallery workout calendar",
@@ -424,17 +442,17 @@
     "Making Dreamer・アプリ、ウェブサービス、ゲーム",
     "Making Dreamer · ऐप, वेब सेवाएँ और गेम"
   ],
-  "우리여정, 미러루, 월급도둑, 모리캠, 트레인갤러리, 유즈픽의 Google Play 링크와 유즈픽 웹, 클로 갤러리 itch.io 게임을 한곳에 모았어요.": [
-    "Find Our Journey, Mirroru, Salary Clock, MORI CAM, Train Gallery and USED PICK on Google Play. Open USED PICK on the web or play Claw Gallery on itch.io.",
-    "Encontre Nossa Jornada, Mirroru, Relógio Salarial, MORI CAM, Train Gallery e USED PICK no Google Play. Acesse o site do USED PICK ou jogue Claw Gallery no itch.io.",
-    "私たちの旅、ミラール、給料時計、モリカム、Train Gallery、USED PICKのGoogle Playリンクと、USED PICKのウェブ版、itch.ioのClaw Galleryをまとめました。",
-    "Google Play पर हमारा सफ़र, मिररू, Salary Clock, मोरी कैम, Train Gallery और USED PICK पाएँ। वेब पर USED PICK खोलें या itch.io पर Claw Gallery खेलें।"
+  "우리여정, 미러루, 여백 메모, 월급도둑, 모리캠, 트레인갤러리, 유즈픽의 Google Play 링크와 유즈픽 웹, 클로 갤러리 itch.io 게임을 한곳에 모았어요.": [
+    "Find Our Journey, Mirroru, Yeobaek Memo, Salary Clock, MORI CAM, Train Gallery and USED PICK on Google Play. Open USED PICK on the web or play Claw Gallery on itch.io.",
+    "Encontre Nossa Jornada, Mirroru, Yeobaek Memo, Relógio Salarial, MORI CAM, Train Gallery e USED PICK no Google Play. Acesse o site do USED PICK ou jogue Claw Gallery no itch.io.",
+    "私たちの旅、ミラール、Yeobaek Memo、給料時計、モリカム、Train Gallery、USED PICKのGoogle Playリンクと、USED PICKのウェブ版、itch.ioのClaw Galleryをまとめました。",
+    "Google Play पर हमारा सफ़र, मिररू, Yeobaek Memo, Salary Clock, मोरी कैम, Train Gallery और USED PICK पाएँ। वेब पर USED PICK खोलें या itch.io पर Claw Gallery खेलें।"
   ],
-  "월급도둑은 Google Play에서, 클로 갤러리는 itch.io에서 만나보세요.": [
-    "Get Salary Clock on Google Play and play Claw Gallery on itch.io.",
-    "Baixe Relógio Salarial no Google Play e jogue Claw Gallery no itch.io.",
-    "給料時計はGoogle Playで、Claw Galleryはitch.ioでお楽しみください。",
-    "Google Play पर Salary Clock पाएँ और itch.io पर Claw Gallery खेलें।"
+  "여백 메모·월급도둑은 Google Play에서, 클로 갤러리는 itch.io에서 만나보세요.": [
+    "Get Yeobaek Memo and Salary Clock on Google Play, and play Claw Gallery on itch.io.",
+    "Baixe Yeobaek Memo e Relógio Salarial no Google Play e jogue Claw Gallery no itch.io.",
+    "Yeobaek Memoと給料時計はGoogle Playで、Claw Galleryはitch.ioでお楽しみください。",
+    "Google Play पर Yeobaek Memo व Salary Clock पाएँ और itch.io पर Claw Gallery खेलें।"
   ],
   "직접 만든 앱과 웹 서비스, 게임을 만나보세요.": [
     "Explore my apps, web services and games.",
