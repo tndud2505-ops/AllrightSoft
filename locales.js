@@ -412,11 +412,11 @@
     "AllrightSoft・アプリ、ウェブサービス、ゲーム",
     "AllrightSoft · ऐप, वेब सेवाएँ और गेम"
   ],
-  "트레인갤러리, 유즈픽(USED PICK), 우리여정, 모리캠(MORI CAM), 미러루, 월급도둑(Clock In / Out), 클로 갤러리(Claw Gallery), 여백 메모(Yeobaek Memo)의 주요 기능과 화면을 확인하세요.": [
-    "Explore Train Gallery, USED PICK, Our Journey, MORI CAM, Mirroru, Salary Clock, Claw Gallery and Yeobaek Memo by AllrightSoft.",
-    "Conheça Train Gallery, USED PICK, Nossa Jornada, MORI CAM, Mirroru, Relógio Salarial, Claw Gallery e Yeobaek Memo da AllrightSoft.",
-    "AllrightSoftのTrain Gallery、USED PICK、私たちの旅、モリカム、ミラール、給料時計、Claw Gallery、Yeobaek Memoの機能と画面をご覧ください。",
-    "AllrightSoft के Train Gallery, USED PICK, हमारा सफ़र, मोरी कैम, मिररू, Salary Clock, Claw Gallery और Yeobaek Memo देखें।"
+  "트레인갤러리, 유즈픽(USED PICK), 우리여정, 모리캠(MORI CAM), 미러루, 월급도둑(Clock In / Out), 클로 갤러리(Claw Gallery), 여백 메모(Yeobaek Memo), 펀치 이펙트(Punch FX), FitRoom의 주요 기능과 화면을 확인하세요.": [
+    "Explore Train Gallery, USED PICK, Our Journey, MORI CAM, Mirroru, Salary Clock, Claw Gallery, Yeobaek Memo, Punch FX and FitRoom by AllrightSoft.",
+    "Conheça Train Gallery, USED PICK, Nossa Jornada, MORI CAM, Mirroru, Relógio Salarial, Claw Gallery, Yeobaek Memo, Punch FX e FitRoom da AllrightSoft.",
+    "AllrightSoftのTrain Gallery、USED PICK、私たちの旅、モリカム、ミラール、給料時計、Claw Gallery、Yeobaek Memo、Punch FX、FitRoomの機能と画面をご覧ください。",
+    "AllrightSoft के Train Gallery, USED PICK, हमारा सफ़र, मोरी कैम, मिररू, Salary Clock, Claw Gallery, Yeobaek Memo, Punch FX और FitRoom देखें।"
   ],
   "여백 메모로 공책과 메모지를 꾸미고, 월급도둑과 클로 갤러리 등 AllrightSoft의 앱과 웹 서비스를 한곳에서 만나보세요.": [
     "Write and decorate notebooks in Yeobaek Memo, and explore Salary Clock, Claw Gallery and more by AllrightSoft.",
@@ -442,11 +442,11 @@
     "Making Dreamer・アプリ、ウェブサービス、ゲーム",
     "Making Dreamer · ऐप, वेब सेवाएँ और गेम"
   ],
-  "우리여정, 미러루, 여백 메모, 월급도둑, 모리캠, 트레인갤러리, 유즈픽의 Google Play 링크와 유즈픽 웹, 클로 갤러리 itch.io 게임을 한곳에 모았어요.": [
-    "Find Our Journey, Mirroru, Yeobaek Memo, Salary Clock, MORI CAM, Train Gallery and USED PICK on Google Play. Open USED PICK on the web or play Claw Gallery on itch.io.",
-    "Encontre Nossa Jornada, Mirroru, Yeobaek Memo, Relógio Salarial, MORI CAM, Train Gallery e USED PICK no Google Play. Acesse o site do USED PICK ou jogue Claw Gallery no itch.io.",
-    "私たちの旅、ミラール、Yeobaek Memo、給料時計、モリカム、Train Gallery、USED PICKのGoogle Playリンクと、USED PICKのウェブ版、itch.ioのClaw Galleryをまとめました。",
-    "Google Play पर हमारा सफ़र, मिररू, Yeobaek Memo, Salary Clock, मोरी कैम, Train Gallery और USED PICK पाएँ। वेब पर USED PICK खोलें या itch.io पर Claw Gallery खेलें।"
+  "우리여정, 미러루, 여백 메모, 월급도둑, 모리캠, 트레인갤러리, 유즈픽, 펀치 이펙트, FitRoom의 Google Play 링크와 유즈픽·FitRoom 웹, 클로 갤러리 itch.io 게임을 한곳에 모았어요.": [
+    "Find Our Journey, Mirroru, Yeobaek Memo, Salary Clock, MORI CAM, Train Gallery, USED PICK, Punch FX and FitRoom on Google Play. Open USED PICK or FitRoom on the web or play Claw Gallery on itch.io.",
+    "Encontre Nossa Jornada, Mirroru, Yeobaek Memo, Relógio Salarial, MORI CAM, Train Gallery, USED PICK, Punch FX e FitRoom no Google Play. Acesse o site do USED PICK ou do FitRoom ou jogue Claw Gallery no itch.io.",
+    "私たちの旅、ミラール、Yeobaek Memo、給料時計、モリカム、Train Gallery、USED PICK、Punch FX、FitRoomのGoogle Playリンクと、USED PICKとFitRoomのウェブ版、itch.ioのClaw Galleryをまとめました。",
+    "Google Play पर हमारा सफ़र, मिररू, Yeobaek Memo, Salary Clock, मोरी कैम, Train Gallery, USED PICK, Punch FX और FitRoom पाएँ। वेब पर USED PICK या FitRoom खोलें या itch.io पर Claw Gallery खेलें।"
   ],
   "여백 메모·월급도둑은 Google Play에서, 클로 갤러리는 itch.io에서 만나보세요.": [
     "Get Yeobaek Memo and Salary Clock on Google Play, and play Claw Gallery on itch.io.",
@@ -478,6 +478,13 @@
     "Making DreamerのSNS",
     "Making Dreamer सोशल खाते"
   ],
+  "펀치 이펙트": ["Punch FX", "Punch FX", "Punch FX", "Punch FX"],
+  "혼자 하는 복싱 영상에서 펀치를 찾아 타격 효과와 효과음을 입혀요.": ["Finds the punches in your solo boxing videos and adds hit effects and sounds.", "Encontra os socos nos seus vídeos de boxe solo e adiciona efeitos e sons de impacto.", "一人で練習したボクシング動画からパンチを見つけ、ヒットエフェクトと効果音を付けます。", "अकेले बॉक्सिंग अभ्यास के वीडियो में पंच ढूँढकर हिट इफ़ेक्ट और आवाज़ जोड़ता है।"],
+  "헬스장·PT 센터의 강사와 회원이 PT 횟수, 출석, 채팅, 식단, 인바디 기록을 함께 써요.": ["Gym and PT coaches and members share session counts, check-ins, chat, meals and body-composition records.", "Instrutores e alunos de academia compartilham sessões, presença, chat, refeições e composição corporal.", "ジムやPTのトレーナーと会員が、残り回数、出席、チャット、食事、体組成の記録を共有します。", "जिम और PT कोच व सदस्य सेशन, हाज़िरी, चैट, भोजन और बॉडी रिकॉर्ड साझा करते हैं।"],
+  "펀치 이펙트에서 펀치에 폭발 효과를 입힌 화면. 인물은 AI로 만든 가상 인물": ["Explosion effect on a punch in Punch FX (AI-generated person)", "Efeito de explosão em um soco no Punch FX (pessoa gerada por IA)", "Punch FXでパンチに爆発エフェクトを付けた画面（人物はAI生成）", "Punch FX में पंच पर विस्फोट इफ़ेक्ट (AI से बना व्यक्ति)"],
+  "펀치 이펙트에서 만화 스타일로 바꾼 화면. 인물은 AI로 만든 가상 인물": ["Comic style in Punch FX (AI-generated person)", "Estilo de quadrinhos no Punch FX (pessoa gerada por IA)", "Punch FXで漫画風にした画面（人物はAI生成）", "Punch FX में कॉमिक स्टाइल (AI से बना व्यक्ति)"],
+  "FitRoom의 부위별 근육·체지방과 인바디 표준 범위 예시 화면": ["Sample muscle, body fat and standard ranges by body part in FitRoom", "Exemplo de músculo, gordura e faixas padrão por parte do corpo no FitRoom", "FitRoomの部位別筋肉・体脂肪と標準範囲のサンプル画面", "FitRoom में शरीर के हिस्सों की मांसपेशी, फ़ैट और मानक सीमा का नमूना"],
+  "FitRoom 강사의 회원 목록 예시 화면": ["Sample member list for a coach in FitRoom", "Exemplo da lista de alunos do instrutor no FitRoom", "FitRoomのトレーナー向け会員一覧のサンプル画面", "FitRoom में कोच की सदस्य सूची का नमूना"],
   "문의 및 기능 제안": [
     "Contact and feature requests",
     "Contato e sugestões",
@@ -520,6 +527,7 @@
   function product(value) {
     const localized = {...value, name:t(value.name), description:t(value.description), kind:t(value.kind), note:t(value.note), linkLabel:t(value.linkLabel)};
     localized.url = value.url ? storeHref(value.url) : value.url;
+    if (value.secondary) localized.secondary = {url:value.secondary.url, label:t(value.secondary.label)};
     return localized;
   }
   window.SiteI18n = Object.freeze({locale,t,product,storeHref});

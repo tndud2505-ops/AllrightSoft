@@ -2,7 +2,7 @@
 
 ## Service status
 
-트레인갤러리, USED PICK(웹·앱), 우리여정, MORI CAM, 미러루, 월급도둑(Clock In / Out), 클로 갤러리(Claw Gallery)를 운영합니다.
+트레인갤러리, USED PICK(웹·앱), 우리여정, MORI CAM, 미러루, 월급도둑(Clock In / Out), 클로 갤러리(Claw Gallery), 여백 메모, 펀치 이펙트, FitRoom을 운영합니다.
 
 서비스가 중지된 Jira Obsidian, K Stock, COTEEPET, EMOTOWN은 서비스 접속 링크 없이 개발 이력 그룹에만 표시합니다. 아래 날짜별 기록은 과거 상태입니다.
 
