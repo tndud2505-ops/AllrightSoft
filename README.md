@@ -13,14 +13,18 @@ HTTPS and existing email/DNS routing when updating the site.
 ## Language-aware catalog and introductions
 
 - Catalog, creator link hub, product names, descriptions and actions follow the
-  visitor's browser languages in order. Supported locales match Train Gallery:
-  `ko-KR`, `en-US`, `en-IN`, `pt-BR`, `ja-JP`, `hi-IN`. Unsupported languages fall
+  visitor's browser languages in order. Supported locales:
+  `ko-KR`, `en-US`, `en-IN`, `pt-BR`, `ja-JP`, `hi-IN`, `de-DE`. Unsupported languages fall
   back to English. A `lang` query or a saved language choice takes precedence;
   the selector's automatic option returns to browser detection.
 - `locales.js` contains the shared translations and locale resolution. The
   original `script.js` product list remains the source for status, ordering,
   approved images and destinations. Existing product functions and Korean
   used-market scope are preserved in translated descriptions.
+- App pages (mori-cam, woori-journey introduction, yeobaek-memo, clock-in-out, punch-fx,
+  train-gallery) use the shared `page-locales.js`. The HTML keeps the original text, and
+  translations sit in the page's `localeData`. Change both when a text changes.
+  Yeobaek Memo's privacy policy keeps one file per language (`privacy-xx.html`).
 - Product introductions can be linked with `?app=woori-journey`, `?app=mori-cam`
   and the other existing product IDs; `lang` is optional. Selection preserves
   both parameters. Google Play links pass the selected `hl` language and do not
@@ -30,7 +34,8 @@ HTTPS and existing email/DNS routing when updating the site.
   is dated December 14 and retains on-device camera processing, ads and device
   settings facts. Update these from `C:/DeVelop/mirror/public/{about.html,privacy.html,page-locales.js}`;
   the public site's policy back link opens its introduction and the introduction's
-  action opens Google Play. No personal photos or account data are copied.
+  action opens Google Play. No personal photos or account data are copied. German was
+  added here first; carry it into the product project before the next copy.
 - `python links/build.py` regenerates the creator hub from the same product list;
   `python links/build.py --check` must pass. Its Making Dreamer brand stays separate
   from the company catalog in every language.

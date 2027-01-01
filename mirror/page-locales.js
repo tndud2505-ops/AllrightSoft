@@ -9,6 +9,7 @@
     if (/^pt(?:-|$)/.test(value)) return 'pt-BR';
     if (/^ja(?:-|$)/.test(value)) return 'ja-JP';
     if (/^hi(?:-|$)/.test(value)) return 'hi-IN';
+    if (/^de(?:-|$)/.test(value)) return 'de-DE';
     if (/^en(?:-|$)/.test(value)) return value === 'en-in' ? 'en-IN' : 'en-US';
     return null;
   }
@@ -40,7 +41,7 @@
       var element = document.createElement('section'), heading = document.createElement('h2'), paragraph = document.createElement('p');
       heading.textContent = section[0]; paragraph.textContent = section[1]; element.append(heading, paragraph); area.append(element);
     });
-    var policyNames = {'ko-KR':'개인정보처리방침','en-US':'Privacy policy','en-IN':'Privacy policy','pt-BR':'Política de privacidade','ja-JP':'プライバシーポリシー','hi-IN':'गोपनीयता नीति'};
+    var policyNames = {'ko-KR':'개인정보처리방침','en-US':'Privacy policy','en-IN':'Privacy policy','pt-BR':'Política de privacidade','ja-JP':'プライバシーポリシー','hi-IN':'गोपनीयता नीति','de-DE':'Datenschutzerklärung'};
     var policy = document.getElementById('policyLink'); policy.textContent = policyNames[locale]; policy.href = './privacy.html?lang=' + locale; policy.hidden = document.body.dataset.page === 'privacy';
     document.getElementById('playLink').href = 'https://play.google.com/store/apps/details?id=kr.suyong.mirrorfocus&hl=' + locale;
     var refs = document.getElementById('externalPolicies'); refs.textContent = '';

@@ -5,3 +5,7 @@
 .hero .site-language{justify-content:center;margin:16px auto 0}
 .product-title-row{flex-wrap:wrap}
 .site-language select:focus-visible{outline:2px solid #145a32;outline-offset:3px}
+html.page-locales:not(:lang(ko)) :is(h1,h2,h3,p,a,summary){letter-spacing:normal}
+html.page-locales:not(:lang(ko)) h1{overflow-wrap:anywhere;hyphens:auto;hyphenate-character:"-"}
+html.page-locales:lang(ja) body *{word-break:normal}
+main div[data-locale-control],header div[data-locale-control],body>div[data-locale-control]{display:flex;margin-bottom:16px}
