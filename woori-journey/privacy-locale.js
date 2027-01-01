@@ -3,7 +3,7 @@
 
   // Standalone public asset: no app imports, user records, or network requests.
   const storageKey = "woori-journey-ui-language-v1";
-  const supported = ["system", "ko-KR", "en-US", "en-IN", "pt-BR", "ja-JP", "hi-IN"];
+  const supported = ["system", "ko-KR", "en-US", "en-IN", "pt-BR", "ja-JP", "hi-IN", "de-DE"];
   const english = {
     pageTitle: "Privacy Policy · Our Journey",
     brand: "Our Journey",
@@ -46,6 +46,45 @@
   const translations = {
     "en-US": english,
     "en-IN": english,
+    "de-DE": {
+      pageTitle: "Datenschutzerklärung · Unsere Reise",
+      brand: "Unsere Reise",
+      languageLabel: "Sprache",
+      languageAria: "Sprache der Datenschutzerklärung",
+      systemLanguage: "Gerätesprache",
+      heading: "Datenschutzerklärung",
+      effective: "Gültig ab 14. Dezember 2026 · Betreiber: 올라잇소프트",
+      intro: "Unsere Reise ist ein Dienst, mit dem Familien und Paare ihr Tagebuch und ihre Fotos in einem Raum aufbewahren, den man nur mit Einladung betritt.",
+      collectionHeading: "Welche Daten wir erheben und wozu",
+      accountData: "Kontokennungen, Anzeigenamen, Anmeldeart und verknüpfte E-Mail-Adressen nutzen wir für die Anmeldung, die Kontowiederherstellung und die Zugriffsprüfung. Für die Anmeldung mit Kakao ist keine E-Mail-Adresse nötig. Beim Schnellstart wird eine Kontokennung für das Gerät erstellt.",
+      spaceData: "Mitgliedschaften im Familienraum, Einladungen und Jahrestage nutzen wir, um den gemeinsamen Raum und den Startbildschirm einzurichten.",
+      diaryData: "Titel, Texte, Daten, Ortsnamen, Bildunterschriften und Tagesstatus, die du eingibst, ausgewählte Fotos und Profilfotos sowie Dateinamen nutzen wir zum Speichern, Anzeigen und Exportieren deiner Einträge. Fotos werden als von der App umgewandelte Dateien gespeichert.",
+      locationData: "Breiten- und Längengrad eines Ortes anzugeben ist freiwillig. Wenn du dem Gerät oder Browser die Standortfreigabe erteilst, kannst du beim Auswählen eines Ortes deinen aktuellen Standort sehen. Nach dem Schließen der App wird dein Standort nicht weiter verfolgt.",
+      searchData: "Suchbegriffe nutzen wir für die Suche in deinen Einträgen und für die Ortssuche. Verbindungsdaten wie IP-Adressen können bei Serververbindungen und Sicherheitsprüfungen an Dienstanbieter übermittelt werden.",
+      storageHeading: "Speicherung und gemeinsamer Zugriff",
+      storageData: "Konten und Einträge werden über Authentifizierung, Datenbanken und privaten Speicher von Supabase verarbeitet, die App-Seiten über Cloudflare bereitgestellt. Die Übertragung erfolgt per HTTPS. Es handelt sich nicht um eine Ende-zu-Ende-Verschlüsselung, bei der auch die Serverbetreiber die Inhalte nicht lesen könnten.",
+      sharingData: "Mitglieder desselben Raums können geteilte Einträge sehen. Bearbeiten und Löschen richtet sich nach den Rechten der Verfasser. Fotos werden nach einer Zugriffsprüfung über zeitlich begrenzte Adressen angezeigt. Die App bietet keine Funktion, Tagebücher oder Fotos öffentlich zugänglich zu machen.",
+      providerData: "Dienstanbieter verarbeiten Daten, um den Dienst zu betreiben. Wir verkaufen keine Tagebücher, Fotos oder Orte und geben sie nicht an Werbedienste weiter.",
+      adsData: "Die Android-App zeigt nach einigen gespeicherten Einträgen gelegentlich eine bildschirmfüllende Anzeige von Google AdMob. Google kann dabei die Werbe-ID, Geräte- und App-Informationen, den ungefähren Standort anhand der IP-Adresse sowie Anzeigenaufrufe und -klicks verarbeiten, um Anzeigen auszuliefern, zu messen und Betrug zu verhindern und – je nach Gesetz und Einwilligung – zu personalisieren. Die Werbe-ID kannst du in den Geräteeinstellungen zurücksetzen oder löschen. Wo eine Einwilligung nötig ist, änderst du deine Wahl in MY unter „Datenschutzeinstellungen für Werbung“. Die Webversion zeigt keine Anzeigen.",
+      mapHeading: "Karten und externe Dienste",
+      mapData: "Karte und Ortsauswahl nutzen Kartenkacheln und Schriften von OpenFreeMap. Kartenanfragen enthalten deine IP-Adresse und den angezeigten Ausschnitt. Wenn das Laden fehlschlägt, werden Kacheln von OpenStreetMap verwendet und die Herkunft der App übermittelt. Anbieter können Verbindungsdaten wie Browserinformationen verarbeiten.",
+      mapSearchData: "Wenn du eine Ortssuche startest, läuft sie über den Server von Unsere Reise. Den öffentlichen Ortsindex für Korea durchsucht die App selbst. Suchen im Ausland und Ersatzsuchen in Korea senden Suchbegriff, Anzeigesprache und Dienstkennung an Nominatim von OpenStreetMap. Die Anfragen gehen vom Vermittlungsserver aus; Verbindungsanbieter wie Cloudflare können IP-Adressen und Sicherheitsmetadaten verarbeiten. Nutzerkennungen, Anmeldedaten, Tagebuchtexte, Fotos oder der aktuelle Standort deines Geräts werden nicht automatisch mitgesendet. Kakao Local wird nur dann über denselben Serverweg genutzt, wenn die kostenlose Nutzung bestätigt und die Anbindung aktiviert wurde.",
+      mapRetentionData: "Um wiederholte Anfragen zu vermeiden, speichert der Server Antworten der OSM-Suche bis zu 24 Stunden lang, höchstens 500 Einträge. Antworten der Kakao-Suche werden nur während der Suche im Arbeitsspeicher angezeigt und nicht dauerhaft als neue Tagebuchorte gespeichert. Von dir gewählte, zulässige Orte aus öffentlichen Daten oder OSM und selbst festgelegte Positionen werden mit dem Tagebuch gespeichert.",
+      kakaoData: "Wenn du ein Kakao-Konto verknüpfst, meldest du dich über den Anmeldebildschirm von Kakao an. Unsere Reise erhält dein Kakao-Passwort nicht. Für die Verarbeitung durch externe Dienste gelten zusätzlich deren Datenschutzerklärungen.",
+      kakaoName: "Kakao",
+      retentionHeading: "Aufbewahrung und Löschung",
+      retentionData: "Dein Konto und deine Einträge werden aufbewahrt, solange du den Dienst nutzt. Einträge im Papierkorb bleiben zur Wiederherstellung erhalten und sind von einem Antrag auf Kontolöschung mit erfasst. Nach einem solchen Antrag prüft der Betreiber deine Identität, löscht das Konto, deine selbst erstellten Einträge, Fotos und Statusangaben sowie die mit dem Konto verknüpften Wiederherstellungs- und Einladungsdaten und informiert dich über das Ergebnis.",
+      retentionLimits: "Einträge anderer Mitglieder und Kopien, die andere bereits heruntergeladen haben, werden nicht gelöscht. Sicherheitsprotokolle und Wiederherstellungskopien bei Speicher- und Dienstanbietern verschwinden je nach Verfahren und Aufbewahrungsregeln möglicherweise nicht sofort. Falls eine gesonderte Aufbewahrung nötig ist, erklären wir, was, warum und wie lange.",
+      deletionHeading: "Löschung von Konto und Daten beantragen",
+      deletionInstructions: ["Wähle in der App unter MY „Kontolöschung beantragen“ oder nutze ohne Installation die ", ". Anträge nehmen wir derzeit per Support-E-Mail entgegen; die Löschung erfolgt nicht automatisch oder sofort."],
+      deletionPage: "Seite zur Kontolöschung",
+      deletionEmail: "Löschung bei tndud2503@gmail.com beantragen",
+      deletionDetails: "Bitte nenne uns deine Anmeldeart, den in der App angezeigten Namen und, falls vorhanden, die E-Mail-Adresse deines Kontos. Wir antworten mit weiteren Schritten zur Identitätsprüfung und dem Umfang der Bearbeitung. Schick keine Passwörter, Wiederherstellungscodes, echten Tagebucheinträge oder Fotos per E-Mail. Exportiere benötigte Einträge vor der Löschung aus der App.",
+      contactHeading: "Kontakt und Änderungen",
+      contactData: ["Auskunft, Berichtigung oder Löschung personenbezogener Daten und Fragen zum Dienst kannst du beim Betreiber 올라잇소프트 unter ", " anfragen. Ändert sich diese Erklärung, aktualisieren wir Datum und Inhalt auf dieser Seite und weisen in der App auf wichtige Änderungen hin."],
+      returnToApp: "Zurück zur App",
+      requestDeletion: "Kontolöschung beantragen",
+    },
     "pt-BR": {
       pageTitle: "Política de Privacidade · Nossa Jornada",
       brand: "Nossa Jornada",
@@ -193,6 +232,7 @@
       if (languageTag === "pt") return "pt-BR";
       if (languageTag === "ja") return "ja-JP";
       if (languageTag === "hi") return "hi-IN";
+      if (languageTag === "de") return "de-DE";
     }
     return "en-US";
   }
